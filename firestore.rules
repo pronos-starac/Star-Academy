@@ -4,6 +4,7 @@ rules_version = '2';
 // À coller dans la console Firebase : Firestore Database → Règles → Publier.
 // Seul le joueur « aurelien » (pseudo + code) est organisateur, sur n'importe quel appareil.
 //
+// VERSION 18 — 28/11/2026 : modification des chansons de l'onglet Prime (auteur ou organisateur).
 // VERSION 17 — 27/10/2026 : chansons chantées par plus de 4 élèves (jusqu'à 17).
 // VERSION 16 — 27/10/2026 : réponses aux avis des chansons de l'onglet Prime (collection songreplies).
 // VERSION 15 — 27/10/2026 : réponses aux commentaires des quotidiennes (champ optionnel « parent »).
@@ -166,7 +167,14 @@ service cloud.firestore {
     match /songs/{sid} {
       allow read: if true;
       allow delete: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
-      allow update: if false;
+      // modification (titre, élèves, pochette) par l'auteur de la chanson ou l'organisateur
+      allow update: if (isAdmin() || (isPlayer() && resource.data.uid == request.auth.uid))
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['title', 'eleves', 'cover'])
+        && (!('cover' in request.resource.data) || (request.resource.data.cover is string && request.resource.data.cover.size() <= 300 && request.resource.data.cover.matches('https://.*')))
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0 && request.resource.data.title.size() <= 80
+        && request.resource.data.eleves is list && request.resource.data.eleves.size() <= 17
+        && request.resource.data.eleves.hasOnly(['amel','antoine','brieuc','cameron','elija','felix','isabella','khalil','kylian','leeloo','maud','melina','morgan','noemie','tracy','ydriss','zoe']);
       allow create: if isPlayer()
         && request.resource.data.keys().hasOnly(['uid', 'prime', 'title', 'eleves', 'at', 'cover'])
         && (!('cover' in request.resource.data) || (request.resource.data.cover is string && request.resource.data.cover.size() <= 300 && request.resource.data.cover.matches('https://.*')))

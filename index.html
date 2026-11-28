@@ -661,14 +661,15 @@ function songStats(id){const rs=Object.values(S.sratings).filter(r=>r.song===id)
   rs.forEach(r=>r.e.forEach(k=>ec[k]=(ec[k]||0)+1));return{rs,avg:notes.length?notes.reduce((a,b)=>a+b,0)/notes.length:null,nn:notes.length,ec};}
 function vSongs(n){
   const reg=registered()&&!S.anon,orga=isOrga(),f=S.songForm,alive=aliveAt(n),allSel=!!f&&alive.every(id=>f.eleves.includes(id));
-  const form=!reg?'':f?`<div class="card songform"><h3>Nouvelle chanson</h3>
+  const pool=f?alive.concat(f.eleves.filter(id=>C[id]&&!alive.includes(id))):alive;
+  const form=!reg?'':f?`<div class="card songform" id="songform"><h3>${f.edit?'Modifier la chanson':'Nouvelle chanson'}</h3>
       <div class="ac"><input type="text" id="song-title" maxlength="80" placeholder="Commence à taper le titre ou l’artiste…" value="${esc(f.title||'')}" aria-label="Titre de la chanson" autocomplete="off" role="combobox" aria-expanded="${!!(S.songSugg&&S.songSugg.length)}">
       ${S.songSugg&&S.songSugg.length?`<ul class="ac-list" role="listbox">${S.songSugg.map((x,i)=>`<li><button type="button" data-act="songPick" data-id="${i}">${x.cover?`<img src="${esc(x.cover)}" alt="" loading="lazy">`:'<span class="nocov">♪</span>'}<span><b>${esc(x.title)}</b><small>${esc(x.artist)}</small></span></button></li>`).join('')}</ul>`:''}
       ${f.cover?`<p class="muted picked"><img src="${esc(f.cover)}" alt=""> Chanson trouvée sur Deezer</p>`:''}</div>
       <span class="sub">Qui chante ? (touche les élèves)</span>
       <div class="row"><button class="btn ghost" data-act="songAll" aria-pressed="${allSel}">${allSel?'Retirer tout le monde':'Tous les élèves'}</button></div>
-      <div class="pool">${alive.map(id=>`<button class="chip${f.eleves.includes(id)?' focus':''}" data-act="songEl" data-id="${id}" aria-pressed="${f.eleves.includes(id)}">${av(id)}<span class="nm">${esc(C[id].name)}</span></button>`).join('')}</div>
-      <div class="row"><button class="btn" data-act="songAdd" data-id="${n}">Ajouter</button><button class="linkbtn" data-act="songCancel">Annuler</button></div></div>`
+      <div class="pool">${pool.map(id=>`<button class="chip${f.eleves.includes(id)?' focus':''}" data-act="songEl" data-id="${id}" aria-pressed="${f.eleves.includes(id)}">${av(id)}<span class="nm">${esc(C[id].name)}</span></button>`).join('')}</div>
+      <div class="row">${f.edit?`<button class="btn" data-act="songSave" data-id="${esc(f.edit)}">Enregistrer</button>`:`<button class="btn" data-act="songAdd" data-id="${n}">Ajouter</button>`}<button class="linkbtn" data-act="songCancel">Annuler</button></div></div>`
     :`<div class="row"><button class="btn" data-act="songNew">+ Nouvelle chanson</button><span class="muted">Le premier qui l’entend l’ajoute, tout le monde la note.</span></div>`;
   const list=S.songs.map(sg=>{const st=songStats(sg.id),mine=S.sratings[sg.id+'_'+S.uid]||{note:null,e:[],text:''},na=st.rs.filter(r=>r.text||r.note).length,srs=S.sreplies.filter(x=>x.song===sg.id),open=na>0||srs.length>0||S.openSong===sg.id,own=sg.uid===S.uid;
     const ecs=SONG_E.map(([k,e])=>`<button class="rx" data-act="songE" data-id="${sg.id}" data-k="${k}" aria-pressed="${mine.e.includes(k)}"${reg?'':' disabled'}>${e}${st.ec[k]?`<b>${st.ec[k]}</b>`:''}</button>`).join('');
@@ -689,7 +690,7 @@ function vSongs(n){
         <div class="song-t"><h3>${esc(sg.title)}</h3><span class="muted"${sg.eleves.length>4?` title="${esc(sg.eleves.map(id=>C[id].name).join(', '))}"`:''}>${sg.eleves.length>4?(alive.every(id=>sg.eleves.includes(id))?'Tous les élèves':sg.eleves.length+' élèves'):sg.eleves.map(id=>esc(C[id].name)).join(' & ')||'—'}</span></div>
         <div class="avg">${st.avg!=null?st.avg.toFixed(1).replace('.',','):'–'}<small>/10 · ${st.nn} note${st.nn>1?'s':''}</small></div></div>
       ${notes}<div class="rc-react">${ecs}</div>
-      <div class="row">${na?`<span class="muted">💬 ${na} avis</span>`:`<button class="linkbtn" data-act="songOpen" data-id="${sg.id}" aria-expanded="${open}">💬 Donner mon avis</button>`}${own||orga?`<button class="linkbtn del" data-act="songDel" data-id="${sg.id}">${S.cmDelArm===sg.id?'Confirmer la suppression':'Supprimer'}</button>`:''}</div>
+      <div class="row">${na?`<span class="muted">💬 ${na} avis</span>`:`<button class="linkbtn" data-act="songOpen" data-id="${sg.id}" aria-expanded="${open}">💬 Donner mon avis</button>`}${own||orga?`<button class="linkbtn" data-act="songEdit" data-id="${sg.id}">Modifier</button>`:''}${own||orga?`<button class="linkbtn del" data-act="songDel" data-id="${sg.id}">${S.cmDelArm===sg.id?'Confirmer la suppression':'Supprimer'}</button>`:''}</div>
       ${open?`<div class="cms">${coms||'<p class="muted">Pas encore d’avis.</p>'}${reg?`<div class="cmform"><textarea id="sr-${sg.id}" maxlength="200" rows="2" placeholder="Ce que tu en as pensé…">${esc(S.drafts['sr-'+sg.id]!=null?S.drafts['sr-'+sg.id]:mine.text)}</textarea><button class="btn" data-act="songTxt" data-id="${sg.id}">OK</button></div>`:''}</div>`:''}
     </article>`;}).join('');
   return form+`<div class="songlist" id="songlist">${list||'<p class="muted">Aucune chanson pour l’instant.</p>'}</div>`;
@@ -719,6 +720,12 @@ async function songAdd(n){
   if(!t){toast('Indique le titre de la chanson.');return;}
   try{await fb.fs.setDoc(fb.fs.doc(fb.db,'songs',S.uid+'_'+Date.now()),Object.assign({uid:S.uid,prime:n,title:t,eleves:cleanOrder(f.eleves||[]).slice(0,N),at:fb.fs.serverTimestamp()},f.cover&&/^https:\/\//.test(f.cover)?{cover:f.cover}:{}));S.songForm=null;S.songSugg=[];render();}
   catch(e){toast((f.eleves||[]).length>4&&/permission/i.test(String(e&&e.code||e))?'Chanson non ajoutée : plus de 4 élèves demande les nouvelles règles Firestore (VERSION 17).':'Chanson non ajoutée ('+errText(e)+').');}
+}
+async function songSave(sid){
+  if(!needPlayer())return;const f=S.songForm||{},t=(f.title||'').trim().slice(0,80);
+  if(!t){toast('Indique le titre de la chanson.');return;}
+  try{await fb.fs.updateDoc(fb.fs.doc(fb.db,'songs',sid),{title:t,eleves:cleanOrder(f.eleves||[]).slice(0,N),cover:f.cover&&/^https:\/\//.test(f.cover)?f.cover:fb.fs.deleteField()});S.songForm=null;S.songSugg=[];render();toast('Chanson modifiée.');}
+  catch(e){toast(/permission/i.test(String(e&&e.code||e))?'Chanson non modifiée : il faut publier les nouvelles règles Firestore (VERSION 18).':'Chanson non modifiée ('+errText(e)+').');}
 }
 async function songReply(sid,rid){
   if(!needPlayer())return;const k='sq-'+rid,txt=(S.drafts[k]||'').trim().slice(0,300);if(!txt){toast('Écris quelque chose avant d’envoyer.');return;}
@@ -1493,6 +1500,8 @@ document.addEventListener('click',e=>{
   else if(a==='songPick')songPick(+id);
   else if(a==='songEl'&&S.songForm){const e=S.songForm.eleves;S.songForm.eleves=e.includes(id)?e.filter(x=>x!==id):e.concat(id);render();}
   else if(a==='songAdd')songAdd(+id);
+  else if(a==='songEdit'){const sg=S.songs.find(x=>x.id===id);if(!sg)return;S.songForm={edit:id,title:sg.title,eleves:sg.eleves.slice(),cover:sg.cover};S.songSugg=[];render();const fm=$('#songform');if(fm)fm.scrollIntoView({block:'start',behavior:'smooth'});}
+  else if(a==='songSave')songSave(id);
   else if(a==='songDel')delDoc('songs',id);
   else if(a==='srReply'){if(!needPlayer())return;const k='sq-'+id,to=t.dataset.to;S.srReply=id;if(to&&!S.drafts[k])S.drafts[k]='@'+to+' ';render();const el=document.getElementById(k);if(el){el.scrollIntoView({block:'center',behavior:'smooth'});el.focus({preventScroll:true});el.setSelectionRange(el.value.length,el.value.length);}}
   else if(a==='srSend')songReply(t.dataset.sg,id);
