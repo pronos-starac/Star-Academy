@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:00:31+01:00",
+  "updated": "2026-11-29T00:06:42+01:00",
   "items": [
     {
       "id": "2026-11-28",
@@ -51,7 +51,8 @@
         "La chanteuse, qui joue six soirs par semaine dans la pièce « 2:22 A Ghost Story » au théâtre Fontaine à Paris, ne peut venir qu'en journée : pas de duo au prochain prime, mais elle promet de revenir voir les élèves avant la fin de l'aventure.",
         "Pour l'All Access du directeur, la journaliste et présentatrice Canelle Sab vient former les élèves aux interviews : chacun passe tour à tour sur le gril pour gagner en aisance et en spontanéité.",
         "Les nommés poursuivent leurs répétitions du prime des face-à-face avec Fanny et Philippine.",
-        "La journée se termine par une soirée de présentations des élèves, ponctuée de fous rires."
+        "La journée se termine par une soirée de présentations des élèves, ponctuée de fous rires.",
+        "Audience : 1,16 million de téléspectateurs (12,4 % de part d'audience, 28,8 % auprès des femmes responsables des achats) pour cette quotidienne, en baisse de 130 000 téléspectateurs sur une semaine."
       ],
       "eleves": [
         "isabella"
@@ -72,6 +73,10 @@
         {
           "name": "Viralmag",
           "url": "https://viralmag.fr/louane-explique-son-absence-au-prime-de-star-academy-2026/"
+        },
+        {
+          "name": "Yahoo Actualités",
+          "url": "https://fr.news.yahoo.com/audiences-pr%C3%A9-access-commence-au-082600486.html"
         }
       ]
     },
