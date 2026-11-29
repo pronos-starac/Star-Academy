@@ -1,6 +1,63 @@
 {
-  "updated": "2026-11-29T00:06:42+01:00",
+  "updated": "2026-11-29T20:01:05+01:00",
   "items": [
+    {
+      "id": "2026-11-29",
+      "title": "Retour sans Ydriss : château de Noël, lettre d'adieu et carton rouge pour Kylian",
+      "tag": null,
+      "primeOut": [
+        "ydriss"
+      ],
+      "primeImmune": "cameron",
+      "points": [
+        "Au lendemain du prime des face-à-face, qui a vu le départ d'Ydriss (sauvé ni par le public, ni par les profs, il a été départagé de Brieuc par ses camarades, 4 voix contre 2) et l'immunité de Cameron, les dix élèves restants rentrent au château.",
+        "Surprise à l'arrivée : le château a été décoré pour Noël, dedans comme dehors, et un grand calendrier de l'Avent attend les académiciens dans la cuisine.",
+        "Au dîner, la troupe débriefe la soirée, puis lit la lettre laissée par Ydriss, qui a glissé un petit mot pour chacun.",
+        "Au débrief du dimanche, Lydia juge le prime « en dents de scie » : des moments magiques, d'autres en dessous du niveau ; elle pointe des défauts sur l'hymne et attend de meilleures entrées la semaine prochaine.",
+        "Kylian écope d'un carton rouge pour « Skyfall » avec Josh Groban : Lydia se dit déçue, lui rappelle que sa voix est une responsabilité et non un cadeau, et l'invite à chasser ses « parasites ».",
+        "Kylian reconnaît s'être mis à chanter sur la partie de Mélina pendant leur duel et se décrit comme son pire ennemi ; Maud lui conseille de mieux apprendre ses textes, Félix le taquine sur sa prononciation.",
+        "Lydia félicite Zoé pour l'ouverture du prime, un défi relevé dont Fanny était ravie, et salue un Ydriss métamorphosé dans le duel avec Rosa Linn.",
+        "Félix se dit déçu de sa battle du top 2 : il s'était mis trop de pression et a mis du temps à entrer dedans ; Lydia félicite ensuite Cameron.",
+        "Annoncé pour la semaine : un prime « comédie musicale » le samedi 5 décembre, avec le metteur en scène Ladislas Chollat aux évaluations, et les venues de Soprano et d'Angèle.",
+        "Rugby oblige, la quotidienne était diffusée exceptionnellement sur TFX vers 16h10 (et sur TF1+) ; retour sur TF1 lundi à 17h30."
+      ],
+      "eleves": [
+        "kylian",
+        "ydriss",
+        "cameron",
+        "felix",
+        "zoe",
+        "maud",
+        "melina",
+        "brieuc"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/11/star-academy-du-29-novembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Femme Actuelle (via Yahoo)",
+          "url": "https://fr.style.yahoo.com/talent-n-cadeau-%C3%A9l%C3%A8ve-star-173532184.html"
+        },
+        {
+          "name": "Puremédias (Ozap)",
+          "url": "https://www.ozap.com/actu/star-academy-qui-de-melina-leeloo-ydriss-ou-brieuc-a-ete-elimine-ce-samedi-28-novembre/658205"
+        },
+        {
+          "name": "Serie News",
+          "url": "https://www.serie-news.com/non-classe/77068-sta-s14-2026-11-28-resume-29-11-2026/"
+        },
+        {
+          "name": "MRadio",
+          "url": "https://mradio.fr/news/musique/58044/star-academy-2026-angele-et-soprano-au-chateau-pour-une-semaine-speciale-comedie-musicale"
+        },
+        {
+          "name": "Serieously (Ouest-France)",
+          "url": "https://serieously.ouest-france.fr/star-academy-deprogrammee-pourquoi-la-quotidienne-de-ce-dimanche-29-novembre-2026-nest-elle-pas-diffusee-sur-tf1/"
+        }
+      ]
+    },
     {
       "id": "2026-11-28",
       "title": "Jour des face-à-face : Ydriss craque, rencontre avec Josh Groban et valises bouclées",
