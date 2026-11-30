@@ -1,6 +1,56 @@
 {
-  "updated": "2026-11-30T00:07:17+01:00",
+  "updated": "2026-11-30T20:01:03+01:00",
   "items": [
+    {
+      "id": "2026-11-30",
+      "title": "Kemmler invite Leeloo à l'Olympia, larmes au débrief et semaine comédie musicale",
+      "tag": null,
+      "points": [
+        "Au téléphone rouge du château, Kemmler appelle Leeloo : il a lu le texte qu'elle a retravaillé d'après ses conseils, lui suggère de reprendre le pont en mêlant anglais et français, puis l'invite à venir le chanter avec lui à son Olympia du 17 avril 2027, à condition qu'elle termine la chanson.",
+        "Leeloo parle d'une « dinguerie », court annoncer la nouvelle à ses camarades qui la félicitent, puis retourne travailler son titre au piano.",
+        "Plus tôt, la suite du débrief de Lydia a été dure pour elle : la prof pointe des attaques parfois fausses, Leeloo fond en larmes en invoquant le stress ; Lydia lui rappelle que les professeurs l'ont sauvée et l'invite à garder le positif, et les autres élèves la réconfortent ensuite.",
+        "Au fil du débrief, Lydia félicite Mélina pour son duo avec Josh Groban, salue Maud et Leeloo pour leur duo avec Christophe Willem et trouve Brieuc et Noémie très complices dans leur face-à-face.",
+        "Mosimann lance la semaine de la comédie musicale : pour les évaluations de mardi, chacun doit transformer une chanson qui n'est pas issue d'un musical en scène racontant une histoire, sous les yeux du metteur en scène Ladislas Chollat, qui créera aussi un tableau du prime.",
+        "Le directeur détaille l'enjeu de samedi : un élève sera éliminé, celui qui gagnera l'immunité du top 3 sera qualifié d'office pour la tournée, et Leeloo décrochera aussi son billet si personne ne dépasse son 16,1 au dernier chanté-dansé et si elle n'est pas éliminée.",
+        "Annoncé : le prime de la tournée aura lieu le vendredi 11 décembre (Miss France occupant le samedi), avec un dernier éliminé et les huit qualifiés pour le Star Ac Tour ; Soprano et Angèle sont attendus au château cette semaine, puis au prime du 5 décembre.",
+        "Moment tendre : Maud remet à Cameron le doudou que sa famille lui a envoyé.",
+        "Le soir, Mélina prend les commandes d'une soirée sur le thème du rouge, l'occasion pour la troupe de relâcher la pression."
+      ],
+      "eleves": [
+        "leeloo",
+        "melina",
+        "maud",
+        "cameron",
+        "brieuc",
+        "noemie"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/11/star-academy-du-30-novembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-kemmler-promet-lolympia-a-leeloo-si-elle-termine-sa-chanson/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/medias/2026/11/30/star-academy-nouvelle-opportunite-pour-leeloo-la-candidate-belge-deja-invitee-sur-scene-a-lolympia-par-un-artiste-video-QKV5KMOA5VAH5MCZAS5X6JJZI4/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000234706.html"
+        },
+        {
+          "name": "Puremédias (Ozap)",
+          "url": "https://www.ozap.com/actu/star-academy-2026-mosimann-annonce-la-date-du-fameux-prime-de-la-tournee/658219"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-angele-au-chateau-prime-des-comedies-musicales-retour-du-calendrier-de-l-avent-ce-qui-attend-les-eleves-cette-semaine"
+        }
+      ]
+    },
     {
       "id": "2026-11-29",
       "title": "Retour sans Ydriss : château de Noël, lettre d'adieu et carton rouge pour Kylian",
@@ -19,7 +69,7 @@
         "Lydia félicite Zoé pour l'ouverture du prime, un défi relevé dont Fanny était ravie, et salue un Ydriss métamorphosé dans le duel avec Rosa Linn.",
         "Félix se dit déçu de sa battle du top 2 : il s'était mis trop de pression et a mis du temps à entrer dedans ; Lydia félicite ensuite Cameron.",
         "Annoncé pour la semaine : un prime « comédie musicale » le samedi 5 décembre, avec le metteur en scène Ladislas Chollat aux évaluations, et les venues de Soprano et d'Angèle.",
-        "Rugby oblige, la quotidienne était diffusée exceptionnellement sur TFX vers 16h10 (et sur TF1+) ; retour sur TF1 lundi à 17h30."
+        "Rugby oblige, la quotidienne était exceptionnellement diffusée sur TFX à 16h10 (et sur TF1+) : 498 000 téléspectateurs, soit 4,9 % de part d'audience et 11,8 % auprès des femmes responsables des achats."
       ],
       "eleves": [
         "kylian",
@@ -53,8 +103,8 @@
           "url": "https://mradio.fr/news/musique/58044/star-academy-2026-angele-et-soprano-au-chateau-pour-une-semaine-speciale-comedie-musicale"
         },
         {
-          "name": "Serieously (Ouest-France)",
-          "url": "https://serieously.ouest-france.fr/star-academy-deprogrammee-pourquoi-la-quotidienne-de-ce-dimanche-29-novembre-2026-nest-elle-pas-diffusee-sur-tf1/"
+          "name": "Puremédias (Ozap) – audiences",
+          "url": "https://www.ozap.com/actu/audiences-dimanche-quel-score-pour-lexceptionnelle-victoire-du-xv-de-france-face-a-lafrique-du-sud-en-finale-du-championnat-des-nations-sur-tf1/658070"
         }
       ]
     },
