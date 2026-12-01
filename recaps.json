@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-01T00:07:06+01:00",
+  "updated": "2026-12-01T20:00:19+01:00",
   "items": [
+    {
+      "id": "2026-12-01",
+      "title": "24 heures pour monter un musical, invités du prime dévoilés et gâteaux sauvés par Kylian",
+      "tag": null,
+      "points": [
+        "Semaine de la comédie musicale : les élèves découvrent la liste des chansons imposées et n'ont qu'environ 24 heures pour transformer leur titre en vrai tableau, avec chant, danse, mise en scène et petite scène jouée.",
+        "Mosimann revient au château détailler le programme : le dernier chanté-dansé aura lieu samedi, la meilleure note décrochera un billet pour la tournée, tout comme le vainqueur de la battle du top 3, et le prime de la tournée suivra deux semaines plus tard.",
+        "Fanny et Philippine dévoilent les invités du prime de samedi : Angèle, Soprano, Pomme et Camille Yembe.",
+        "Annoncé pour samedi : Angèle avec « On verra » et un medley de ses tubes, Soprano avec « Roule » aux côtés d'un académicien, Pomme en duo sur « Seule dans la foule » et Camille Yembe sur « Rien à fêter ».",
+        "Au cours de chant, Sofia mêle chant et cuisine pour plonger la troupe dans l'ambiance des comédies musicales.",
+        "Pendant le cours de danse de Jonathan, les élèves oublient les gâteaux de Sofia dans le four : Kylian fonce les sortir et les pâtisseries sont sauvées.",
+        "Plus tôt, Kylian s'était réveillé avec un œil irrité.",
+        "Après une séance de mise en place, la soirée est entièrement consacrée aux répétitions des évaluations, passées ensuite devant le metteur en scène Ladislas Chollat ; leur verdict est attendu mercredi."
+      ],
+      "eleves": [
+        "kylian"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-1er-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-voici-les-artistes-invites-pour-le-prime-du-5-decembre-special-comedies-musicales"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000234923.html"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-trois-eleves-chantent-je-viens-du-sud-aux-evaluations/"
+        }
+      ]
+    },
     {
       "id": "2026-11-30",
       "title": "Kemmler invite Leeloo à l'Olympia, larmes au débrief et semaine comédie musicale",
@@ -14,7 +50,8 @@
         "Le directeur détaille l'enjeu de samedi : un élève sera éliminé, celui qui gagnera l'immunité du top 3 sera qualifié d'office pour la tournée, et Leeloo décrochera aussi son billet si personne ne dépasse son 16,1 au dernier chanté-dansé et si elle n'est pas éliminée.",
         "Annoncé : le prime de la tournée aura lieu le vendredi 11 décembre (Miss France occupant le samedi), avec un dernier éliminé et les huit qualifiés pour le Star Ac Tour ; Soprano et Angèle sont attendus au château cette semaine (Angèle dès mercredi), puis au prime du 5 décembre.",
         "Moment tendre : Maud remet à Cameron le doudou que sa famille lui a envoyé.",
-        "Le soir, Mélina prend les commandes d'une soirée sur le thème du rouge, l'occasion pour la troupe de relâcher la pression."
+        "Le soir, Mélina prend les commandes d'une soirée sur le thème du rouge, l'occasion pour la troupe de relâcher la pression.",
+        "Audience : 1,34 million de téléspectateurs (13,9 % de part d'audience, 35,8 % auprès des femmes responsables des achats), en hausse de 1,6 point sur une semaine ; 242 000 fidèles pour la rediffusion sur TFX."
       ],
       "eleves": [
         "leeloo",
