@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-01T20:00:19+01:00",
+  "updated": "2026-12-02T20:00:07+01:00",
   "items": [
+    {
+      "id": "2026-12-02",
+      "title": "Évaluations comédie musicale : Brieuc, Félix et Kylian nommés, Isabella fait l'unanimité",
+      "tag": "nominations",
+      "nominees": [
+        "brieuc",
+        "felix",
+        "kylian"
+      ],
+      "points": [
+        "En fin d'émission, Mosimann annonce les trois nommés de la semaine : Brieuc, Félix et Kylian, derniers du classement ; l'un d'eux quittera le château samedi 5 décembre au prime des comédies musicales, un autre étant sauvé par le public et le troisième repêché par ses camarades.",
+        "La quotidienne revient sur les évaluations spéciales comédie musicale, passées devant les professeurs et le metteur en scène Ladislas Chollat : chacun devait transformer une chanson en petit spectacle, avec jeu, décor et mise en scène.",
+        "Isabella, sur « Je viens du Sud » de Chimène Badi, fait l'unanimité : le jury salue sa joie, son énergie et une mise en scène sobre, et Lydia apprécie un scénario clair et fin.",
+        "Noémie, sur « Je n'ai que mon âme » de Natasha St-Pier, est félicitée pour sa progression : Ladislas Chollat voit une vraie évolution au fil de sa scène et se dit ému, tandis que Jonathan reste plus mitigé.",
+        "Félix, sur « Aïcha » de Khaled, est surpris avec une antisèche posée sur un fauteuil : Mosimann parle d'une évaluation ratée faute de connaître la chanson, et Jonathan lui reproche un manque d'investissement.",
+        "Brieuc, sur « Partir un jour » dans la version de Juliette Armanet, laisse le jury perplexe : erreurs dans les paroles et regard manquant d'intensité, même si Mosimann apprécie le moment où il installe son décor.",
+        "Kylian, qui a misé sur l'humour et s'est fait couronner pendant « Je viens du Sud », paie ses oublis de texte et ses paroles improvisées ; les profs lui rappellent qu'il ne peut pas toujours compter sur sa seule voix.",
+        "Cameron, immunisé cette semaine, divise sur « Mon amie la rose » : la voix est saluée, mais Ladislas Chollat est déçu par une mise en scène où il quitte trop longtemps la scène.",
+        "Leeloo, sur « Nuit 17 à 52 » de Christine and the Queens, reçoit des avis partagés : Jonathan la trouve pas assez entrée dans l'univers du musical, Lydia nuance ; Zoé, Maud et Mélina n'apparaissent que brièvement.",
+        "Première case du calendrier de l'Avent : les académiciens rencontrent des collégiens pour un moment de partage."
+      ],
+      "eleves": [
+        "brieuc",
+        "felix",
+        "kylian",
+        "isabella",
+        "noemie",
+        "cameron",
+        "leeloo"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-2-decembre-2026-nominations-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-kylian-brieuc-et-felix-menaces-delimination-samedi/"
+        },
+        {
+          "name": "PureBreak (Volum)",
+          "url": "https://www.purebreak.com/news/star-academy-2026-voici-les-trois-eleves-nommes-avant-le-prime-special-comedie-musicale/266953"
+        },
+        {
+          "name": "Ouest-France (Serieously)",
+          "url": "https://serieously.ouest-france.fr/nominations-star-academy-2026-qui-sont-les-trois-eleves-nommes-ce-2-decembre/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000235159.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-01",
       "title": "24 heures pour monter un musical, invités du prime dévoilés et gâteaux sauvés par Kylian",
