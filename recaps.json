@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:00:07+01:00",
+  "updated": "2026-12-03T00:07:16+01:00",
   "items": [
     {
       "id": "2026-12-02",
@@ -51,6 +51,10 @@
         {
           "name": "AlloCiné",
           "url": "https://www.allocine.fr/tvactu/articles/article-1000235159.html"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-qui-sont-les-eleves-nommes-pour-le-prime-du-5-decembre"
         }
       ]
     },
@@ -66,7 +70,8 @@
         "Au cours de chant, Sofia mêle chant et cuisine pour plonger la troupe dans l'ambiance des comédies musicales.",
         "Pendant le cours de danse de Jonathan, les élèves oublient les gâteaux de Sofia dans le four : Kylian fonce les sortir et les pâtisseries sont sauvées.",
         "Plus tôt, Kylian s'était réveillé avec un œil irrité.",
-        "Après une séance de mise en place, la soirée est entièrement consacrée aux répétitions des évaluations, passées ensuite devant le metteur en scène Ladislas Chollat ; leur verdict est attendu mercredi."
+        "Après une séance de mise en place, la soirée est entièrement consacrée aux répétitions des évaluations, passées ensuite devant le metteur en scène Ladislas Chollat ; leur verdict est attendu mercredi.",
+        "Audience : 1,34 million de téléspectateurs (13,9 % de part d'audience), en hausse par rapport à la quotidienne de la veille (1,16 million, 12,3 %)."
       ],
       "eleves": [
         "kylian"
@@ -87,6 +92,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-trois-eleves-chantent-je-viens-du-sud-aux-evaluations/"
+        },
+        {
+          "name": "Médias Infos",
+          "url": "https://mediasinfosblog.com/2026/12/02/decouvrez-les-audiences-tele-dhier-mardi-1er-decembre-2026-a-savoir/"
         }
       ]
     },
