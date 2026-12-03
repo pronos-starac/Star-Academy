@@ -1,6 +1,64 @@
 {
-  "updated": "2026-12-03T00:07:16+01:00",
+  "updated": "2026-12-03T20:00:52+01:00",
   "items": [
+    {
+      "id": "2026-12-03",
+      "title": "Seul le public votera, Angèle fête son anniversaire au château et Brieuc craque",
+      "tag": null,
+      "immCands": [
+        "isabella",
+        "noemie",
+        "maud"
+      ],
+      "points": [
+        "Mosimann débriefe au château des évaluations comédie musicale qui l'ont déçu, lui comme les professeurs : selon lui, les élèves n'ont pas poussé leurs propositions assez loin pour une huitième semaine.",
+        "Top 3 : Isabella termine première, devant Noémie et Maud ; les trois s'affronteront samedi dans la battle sur « Le monde est stone » de Starmania, avec l'immunité pour la semaine suivante à la clé.",
+        "Brieuc, Félix et Kylian restent nommés, mais la règle change : samedi, le public sauvera deux d'entre eux et les élèves ne pourront plus repêcher un camarade ; le moins soutenu quittera le château.",
+        "Le directeur précise que ce vote réservé au public vaudra aussi pour la suite, à commencer par le prime de la tournée annoncé pour le vendredi 11 décembre.",
+        "Le contrecoup est rude pour Brieuc, qui fond en larmes au confessionnal.",
+        "Ladji ouvre la journée par un cours de sport avec la vice-championne olympique Élodie Clouvel, qui initie les académiciens au pentathlon moderne.",
+        "Au théâtre, Papy et Lydia lancent la préparation du musical du prime et distribuent les rôles ; Isabella décroche le tableau chanté-dansé.",
+        "Annoncé pour samedi : Maud et Zoé chanteront avec Angèle, Isabella avec Soprano, Mélina en duo avec Pomme et Leeloo avec Camille Yembe.",
+        "Case du calendrier de l'Avent : Angèle découvre le château avec son chien, puis Pomme surgit avec un gâteau pour fêter ses 31 ans avec un jour d'avance ; tout le monde chante, notamment « Ta reine ».",
+        "La production installe même une friterie dans le parc, et la soirée se termine autour de frites, cheddar et bacon avec les deux chanteuses."
+      ],
+      "eleves": [
+        "brieuc",
+        "felix",
+        "kylian",
+        "isabella",
+        "noemie",
+        "maud",
+        "zoe",
+        "melina"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-3-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Portail Free",
+          "url": "https://portail.free.fr/divertissement/musique/star-academy-les-eleves-prives-de-votes-samedi-mosimann-fait-une-grande-annonce-pour-le-prime/"
+        },
+        {
+          "name": "DH Les Sports+",
+          "url": "https://www.dhnet.be/medias/television/2026/12/03/duo-improvise-anniversaire-surprise-soiree-frites-angele-a-fait-ses-premiers-pas-a-la-star-academy-videos-WTDELKXO7ZBNFOABSEYVZU4IY4/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://allocine.fr/tvactu/articles/article-1000235366.html"
+        },
+        {
+          "name": "Toute la télé",
+          "url": "https://toutelatele.ouest-france.fr/star-academy-3-garcons-en-danger-tf1-frappe-un-grand-coup-191904"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-decouvrez-le-top-3-de-la-semaine"
+        }
+      ]
+    },
     {
       "id": "2026-12-02",
       "title": "Évaluations comédie musicale : Brieuc, Félix et Kylian nommés, Isabella fait l'unanimité",
@@ -20,7 +78,7 @@
         "Kylian, qui a misé sur l'humour et s'est fait couronner pendant « Je viens du Sud », paie ses oublis de texte et ses paroles improvisées ; les profs lui rappellent qu'il ne peut pas toujours compter sur sa seule voix.",
         "Cameron, immunisé cette semaine, divise sur « Mon amie la rose » : la voix est saluée, mais Ladislas Chollat est déçu par une mise en scène où il quitte trop longtemps la scène.",
         "Leeloo, sur « Nuit 17 à 52 » de Christine and the Queens, reçoit des avis partagés : Jonathan la trouve pas assez entrée dans l'univers du musical, Lydia nuance ; Zoé, Maud et Mélina n'apparaissent que brièvement.",
-        "Première case du calendrier de l'Avent : les académiciens rencontrent des collégiens pour un moment de partage."
+        "Première case du calendrier de l'Avent : les académiciens rencontrent des collégiens pour un moment de partage. Audience : 1,33 million de téléspectateurs (14 % de part d'audience, pic à 2,1 millions, 42 % auprès des femmes responsables des achats de moins de 50 ans)."
       ],
       "eleves": [
         "brieuc",
@@ -53,8 +111,8 @@
           "url": "https://www.allocine.fr/tvactu/articles/article-1000235159.html"
         },
         {
-          "name": "CGTV",
-          "url": "https://www.cg-tv.com/articles/star-academy-qui-sont-les-eleves-nommes-pour-le-prime-du-5-decembre"
+          "name": "Toute la télé",
+          "url": "https://toutelatele.ouest-france.fr/star-academy-3-garcons-en-danger-tf1-frappe-un-grand-coup-191904"
         }
       ]
     },
