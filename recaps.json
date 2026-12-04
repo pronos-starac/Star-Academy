@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:00:16+01:00",
+  "updated": "2026-12-05T00:06:37+01:00",
   "items": [
     {
       "id": "2026-12-04",
@@ -8,6 +8,7 @@
       "points": [
         "Case du calendrier de l'Avent : Soprano débarque par surprise au château, qu'il n'avait jamais visité ; les élèves lui font faire le tour de toutes les pièces, puis il déjeune avec eux et partage son expérience.",
         "Le chanteur marseillais termine par un selfie souvenir dans le bureau du directeur, avant de répéter « Roule » avec Isabella, leur duo prévu pour le prime de samedi.",
+        "En cuisine, les élèves l'interrogent sur ses concerts au Vélodrome et la pression de la scène ; Soprano se confie sur sa famille et son père, et Isabella, touchée, lui demande un câlin.",
         "Ladislas Chollat appelle Noémie pour lui annoncer qu'elle a été choisie pour un tableau consacré aux Misérables au prime, et lui présente son personnage ; elle doit y chanter « J'avais rêvé ».",
         "La journée démarre par les répétitions du prime : Fanny fait travailler à Zoé son duo avec Angèle.",
         "Fanny réunit ensuite toute la troupe pour répéter l'ouverture, qui remplace l'hymne cette semaine : « Another Day of Sun », tirée de La La Land ; Jonathan leur en apprend ensuite la chorégraphie.",
@@ -31,6 +32,10 @@
         {
           "name": "CGTV",
           "url": "https://www.cg-tv.com/articles/star-academy-decouvrez-le-top-3-de-la-semaine"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/star-academy-2026-isabella-et-soprano-moment-emouvant-avant-leur-duo/"
         }
       ]
     },
