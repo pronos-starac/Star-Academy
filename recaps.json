@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-04T00:06:31+01:00",
+  "updated": "2026-12-04T20:00:16+01:00",
   "items": [
+    {
+      "id": "2026-12-04",
+      "title": "Soprano découvre enfin le château, Noémie choisie pour Les Misérables",
+      "tag": null,
+      "points": [
+        "Case du calendrier de l'Avent : Soprano débarque par surprise au château, qu'il n'avait jamais visité ; les élèves lui font faire le tour de toutes les pièces, puis il déjeune avec eux et partage son expérience.",
+        "Le chanteur marseillais termine par un selfie souvenir dans le bureau du directeur, avant de répéter « Roule » avec Isabella, leur duo prévu pour le prime de samedi.",
+        "Ladislas Chollat appelle Noémie pour lui annoncer qu'elle a été choisie pour un tableau consacré aux Misérables au prime, et lui présente son personnage ; elle doit y chanter « J'avais rêvé ».",
+        "La journée démarre par les répétitions du prime : Fanny fait travailler à Zoé son duo avec Angèle.",
+        "Fanny réunit ensuite toute la troupe pour répéter l'ouverture, qui remplace l'hymne cette semaine : « Another Day of Sun », tirée de La La Land ; Jonathan leur en apprend ensuite la chorégraphie.",
+        "En salle de danse, Isabella répète avec Jonathan son tableau chanté-dansé sur « Carmen » de Stromae.",
+        "Dans l'All Access du directeur, la créatrice de mode Jeanne Friot, qui a conçu des costumes de scène pour Mosimann, vient parler mode avec les élèves et leur propose des tenues."
+      ],
+      "eleves": [
+        "noemie",
+        "isabella",
+        "zoe"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-4-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "ActuaNews",
+          "url": "https://actuanews.fr/2026/12/04/star-academy-cameron-et-zoe-decrochent-les-premiers-roles-noemie-aura-son-grand-moment-et-deux-places-pour-la-tournee-seront-attribuees/"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-decouvrez-le-top-3-de-la-semaine"
+        }
+      ]
+    },
     {
       "id": "2026-12-03",
       "title": "Seul le public votera, Angèle fête son anniversaire au château et Brieuc craque",
@@ -19,8 +52,8 @@
         "Ladji ouvre la journée par un cours de sport avec la vice-championne olympique Élodie Clouvel, qui initie les académiciens au pentathlon moderne.",
         "Au théâtre, Papy et Lydia lancent la préparation du musical du prime et distribuent les rôles ; Isabella décroche le tableau chanté-dansé, et Mélina aide Zoé à donner une dimension théâtrale à son « Sous le ciel de Paris ».",
         "Annoncé pour samedi par Fanny et Philippine : Maud, émue aux larmes, chantera « Ta reine » avec Angèle, Zoé chantera aussi avec elle, Isabella avec Soprano, Mélina en duo avec Pomme et Leeloo avec Camille Yembe.",
-        "Case du calendrier de l'Avent : Angèle découvre le château avec son chien, puis Pomme surgit avec un gâteau pour fêter ses 31 ans avec un jour d'avance ; tout le monde chante, notamment « Ta reine ».",
-        "La production installe même une friterie dans le parc, et la soirée se termine autour de frites, cheddar et bacon avec les deux chanteuses."
+        "Case du calendrier de l'Avent : Angèle découvre le château avec son chien, puis Pomme surgit avec un gâteau pour fêter ses 31 ans avec un jour d'avance ; tout le monde chante, notamment « Ta reine » ; la production installe même une friterie dans le parc, et la soirée se termine autour de frites, cheddar et bacon avec les deux chanteuses.",
+        "Audience : 1,02 million de téléspectateurs entre 17h29 et 18h37 (11,8 % de part d'audience), soit 1,7 point et près de 239 000 fidèles de moins en une semaine."
       ],
       "eleves": [
         "brieuc",
