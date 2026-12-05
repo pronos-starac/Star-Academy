@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-05T00:06:37+01:00",
+  "updated": "2026-12-05T20:00:07+01:00",
   "items": [
+    {
+      "id": "2026-12-05",
+      "title": "Dernières répétitions sur le plateau et soirée nostalgie avant le prime des comédies musicales",
+      "tag": null,
+      "points": [
+        "Dernière ligne droite avant le prime des comédies musicales : après une semaine de travail, la troupe reprend ensemble les derniers accords et harmonies, puis file sur le plateau pour une ultime répétition.",
+        "Sur scène, les élèves calent d'abord l'ouverture sur « Another Day of Sun » de La La Land, puis le grand musical collectif de la soirée.",
+        "Isabella enchaîne son duo « Roule » avec Soprano et son tableau chanté-dansé, tandis que Noémie peaufine son tableau tiré des Misérables.",
+        "De retour au château, une nouvelle case du calendrier de l'Avent révèle une clé USB : les académiciens y revoient les images de leur casting et du moment où ils ont appris qu'ils entraient au château.",
+        "Une séquence nostalgique qui pousse chacun à mesurer le chemin parcouru en quelques mois.",
+        "Brieuc, Félix et Kylian, nommés de la semaine, glissent leurs lettres dans les boîtes aux lettres, au cas où le public ne les sauverait pas.",
+        "Annoncé pour le prime du soir : Cameron, immunisé, ouvre le show avec « Your Song » d'Elton John, avant les duos avec Angèle, Soprano, Pomme et Camille Yembe et la battle du top 3 sur « Le monde est stone »."
+      ],
+      "eleves": [
+        "isabella",
+        "noemie",
+        "brieuc",
+        "felix",
+        "kylian",
+        "cameron"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-5-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Série News",
+          "url": "https://www.serie-news.com/tnt/tf1/79414-star-academy-sur-tf1-a-17-h-15-comment-les-eleves-repetent-leur-comedie-musicale-avant-le-prime-05-12-2026/"
+        },
+        {
+          "name": "Femin Actu",
+          "url": "https://www.feminactu.com/2026/12/star-academy-du-5-decembre/"
+        }
+      ]
+    },
     {
       "id": "2026-12-04",
       "title": "Soprano découvre enfin le château, Noémie choisie pour Les Misérables",
@@ -13,7 +49,8 @@
         "La journée démarre par les répétitions du prime : Fanny fait travailler à Zoé son duo avec Angèle.",
         "Fanny réunit ensuite toute la troupe pour répéter l'ouverture, qui remplace l'hymne cette semaine : « Another Day of Sun », tirée de La La Land ; Jonathan leur en apprend ensuite la chorégraphie.",
         "En salle de danse, Isabella répète avec Jonathan son tableau chanté-dansé sur « Carmen » de Stromae.",
-        "Dans l'All Access du directeur, la créatrice de mode Jeanne Friot, qui a conçu des costumes de scène pour Mosimann, vient parler mode avec les élèves et leur propose des tenues."
+        "Dans l'All Access du directeur, la créatrice de mode Jeanne Friot, qui a conçu des costumes de scène pour Mosimann, vient parler mode avec les élèves et leur propose des tenues.",
+        "Audience : 1,17 million de téléspectateurs (12,7 % de part d'audience, 35,2 % chez les femmes responsables des achats de moins de 50 ans) pour cette quotidienne sur TF1."
       ],
       "eleves": [
         "noemie",
@@ -36,6 +73,10 @@
         {
           "name": "Viralmag",
           "url": "https://viralmag.fr/star-academy-2026-isabella-et-soprano-moment-emouvant-avant-leur-duo/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
