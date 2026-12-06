@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-06T00:06:33+01:00",
+  "updated": "2026-12-06T20:00:44+01:00",
   "items": [
+    {
+      "id": "2026-12-06",
+      "title": "Après le départ de Brieuc, sa lettre émeut le château et Noémie savoure son billet pour la tournée",
+      "tag": null,
+      "primeDate": "2026-12-11",
+      "primeOut": [
+        "brieuc"
+      ],
+      "primeImmune": "noemie",
+      "points": [
+        "Retour sur le prime des comédies musicales : Brieuc est éliminé par le seul vote du public, qui a sauvé Félix puis Kylian ; il quitte le château après huit semaines.",
+        "Noémie, victorieuse de la battle du top 3 sur « Le monde est stone », décroche l'immunité et le premier billet pour la tournée ; Isabella obtient le second grâce à son 17,2/20 sur « Carmen » de Stromae.",
+        "Dans le bus du retour, Noémie n'en revient pas et parle de son rêve le plus fou ; elle emmènerait Zoé en tournée, Isabella choisirait Cameron, qu'elle appelle « ma maison ».",
+        "Après le déjeuner, la troupe va chercher la lettre de Brieuc et la lit à voix haute : il y confie sa peur initiale de ne pas trouver sa place, salue ses camarades et glisse un mot, tendre ou moqueur, à chacun.",
+        "Les élèves adorent cette lettre, Zoé y retrouve tout le côté joyeux de Brieuc, et Sofia assure qu'il peut être fier de lui.",
+        "Débrief de Lydia : elle juge ce prime plus réussi que le précédent, félicite Noémie pour sa « métamorphose », rassure Maud, déçue de sa battle, et Cameron, qui pensait avoir raté son solo.",
+        "Elle relève quelques soucis de justesse chez Félix, desservi selon elle par une semaine difficile, et chez Kylian, mais trouve Leeloo extraordinaire de puissance.",
+        "Le calendrier de l'Avent réserve une surprise au théâtre : un baby-foot et des calendriers en chocolat pour toute la troupe.",
+        "Annoncé pour la semaine : Noémie et Isabella sont dispensées d'épreuves, les sept autres passent un marathon théâtre, danse et chant avant le prime de la tournée, avancé au vendredi 11 décembre à cause de Miss France."
+      ],
+      "eleves": [
+        "brieuc",
+        "noemie",
+        "isabella",
+        "zoe",
+        "maud",
+        "cameron",
+        "felix",
+        "kylian"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-6-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/programmes/2026/12/06/star-academy-brieuc-est-le-premier-belge-elimine-il-laisse-une-lettre-drole-et-emouvante-aux-eleves-vous-etes-tous-si-extraordinaires-2SEDWXSNBBBPPFBP27MG3KE7SA/"
+        },
+        {
+          "name": "Paris Match Belgique – tournée",
+          "url": "https://www.parismatch.be/culture/programmes/2026/12/06/star-academy-voici-qui-sont-les-deux-eleves-deja-qualifies-pour-la-tournee-je-narrive-pas-a-y-croire-NGEIMOHZA5G6XJIEQY3SA2EMCU/"
+        },
+        {
+          "name": "Serie News",
+          "url": "https://www.serie-news.com/non-classe/79798-sta-s14-2026-12-05-resume-06-12-2026/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-brieuc-elimine-par-le-seul-vote-du-public-felix-et-kylian-sauves/"
+        },
+        {
+          "name": "Volum (PureBreak)",
+          "url": "https://www.purebreak.com/news/felix-brieuc-ou-kylian-qui-a-ete-elimine-de-la-star-academy-a-une-semaine-du-prime-speciale-tournee/266986"
+        }
+      ]
+    },
     {
       "id": "2026-12-05",
       "title": "Dernières répétitions sur le plateau et soirée nostalgie avant le prime des comédies musicales",
