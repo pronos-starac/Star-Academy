@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-06T20:00:44+01:00",
+  "updated": "2026-12-07T20:00:59+01:00",
   "items": [
+    {
+      "id": "2026-12-07",
+      "title": "Mosimann lance le marathon des évaluations, la tournée se joue en trois épreuves",
+      "tag": null,
+      "points": [
+        "Mosimann vient au château dévoiler le programme de la semaine : un marathon d'évaluations en trois épreuves, dont Noémie et Isabella, déjà qualifiées pour la tournée, sont dispensées.",
+        "Sept élèves restent en lice pour la troisième place directe dans la tournée : Cameron, Félix, Kylian, Leeloo, Maud, Mélina et Zoé.",
+        "Le principe : théâtre le lundi matin devant Michèle Laroque, avec deux éliminés ; danse l'après-midi devant Denitsa Ikonomova, avec deux autres sortis ; puis chant le mardi matin pour les trois derniers, face à Loïc Nottet.",
+        "Pour le théâtre, chacun doit choisir un texte parmi sept et l'apprendre par cœur ; pour la danse, il faut créer une chorégraphie sur l'un des trois morceaux proposés par Jonathan.",
+        "Les académiciens passent toute la soirée à préparer ces épreuves.",
+        "Lydia termine son débrief du prime en visionnant le musical avec la troupe : elle l'a adoré et assure que toute l'équipe pédagogique est très fière.",
+        "Elle félicite à nouveau Noémie pour son tableau des Misérables et salue le travail de Jonathan, qui a taillé sur mesure le tableau chanté-dansé d'Isabella.",
+        "Annoncé pour vendredi 11 décembre : le prime de la tournée, où le public éliminera un élève aux portes du Star Ac Tour."
+      ],
+      "eleves": [
+        "noemie",
+        "isabella",
+        "cameron",
+        "felix",
+        "kylian",
+        "leeloo",
+        "maud",
+        "melina"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-7-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-laroque-ikonomova-et-nottet-evaluent-les-eleves-lundi-et-mardi/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000235809.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-06",
       "title": "Après le départ de Brieuc, sa lettre émeut le château et Noémie savoure son billet pour la tournée",
@@ -19,7 +58,8 @@
         "Débrief de Lydia : elle juge ce prime plus réussi que le précédent, félicite Noémie pour sa « métamorphose », rassure Maud, déçue de sa battle, et Cameron, qui pensait avoir raté son solo.",
         "Elle relève quelques soucis de justesse chez Félix, desservi selon elle par une semaine difficile, et chez Kylian, mais trouve Leeloo extraordinaire de puissance.",
         "Le calendrier de l'Avent réserve une surprise au théâtre : un baby-foot et des calendriers en chocolat pour toute la troupe.",
-        "Annoncé pour la semaine : Noémie et Isabella sont dispensées d'épreuves, les sept autres passent un marathon théâtre, danse et chant avant le prime de la tournée, avancé au vendredi 11 décembre à cause de Miss France."
+        "Annoncé pour la semaine : Noémie et Isabella sont dispensées d'épreuves, les sept autres passent un marathon théâtre, danse et chant avant le prime de la tournée, avancé au vendredi 11 décembre à cause de Miss France.",
+        "Audience : 934 000 téléspectateurs pour cette quotidienne du dimanche, soit 10,8 % de part d'audience et 20 % chez les femmes responsables des achats de moins de 50 ans."
       ],
       "eleves": [
         "brieuc",
