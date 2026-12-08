@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-07T20:00:59+01:00",
+  "updated": "2026-12-08T20:00:05+01:00",
   "items": [
+    {
+      "id": "2026-12-08",
+      "title": "Marathon des évaluations : Cameron, Mélina, Félix et Kylian sortent, trois filles pour un ticket",
+      "tag": "nominations",
+      "nominees": [
+        "cameron",
+        "melina",
+        "felix",
+        "kylian"
+      ],
+      "points": [
+        "Cameron et Mélina, éliminés au théâtre, puis Félix et Kylian, sortis en danse, quittent le marathon des évaluations : ils sont nommés pour le prime de la tournée de vendredi, où seul le public votera, et deux autres élèves les rejoindront.",
+        "Au théâtre, devant Michèle Laroque, Papy et Mosimann, chacun joue une émotion : la colère pour Félix et Kylian, la rencontre pour Maud et Cameron, la joie pour Zoé, la jalousie pour Leeloo et la honte pour Mélina.",
+        "Leeloo prend la tête du classement théâtre devant Félix, Zoé, Maud et Kylian ; Michèle Laroque dit n'avoir ressenti aucune émotion chez Mélina, qui finit en pleurs dans les toilettes.",
+        "L'après-midi, en danse face à Denitsa Ikonomova, Jonathan et Mosimann, chacun présente une chorégraphie de trente secondes : Zoé sur « Melancholia » d'Ambre, Kylian et Maud sur « Can't Stop the Feeling », Leeloo et Félix sur un titre de Timbaland, Félix avec un tabouret.",
+        "Leeloo, persuadée d'avoir raté sa danse et en larmes, termine pourtant première devant Zoé et Maud ; Jonathan juge Zoé indispensable pour la tournée, tandis que la prestation de Félix est jugée en dessous.",
+        "Leeloo, Zoé et Maud se disputeront donc en chant la troisième place directe dans la tournée, avec l'immunité ; Lydia les fait travailler : Maud et Zoé sur « Les étoiles » de Louane, Leeloo sur « Ma révérence » de Véronique Sanson.",
+        "Case du calendrier de l'Avent : des lettres de fans attendent les élèves dans leurs boîtes aux lettres.",
+        "Annoncés pour le prime de vendredi par Fanny et Philippine : Vianney, Jean-Louis Aubert, LP, Suzane, Nour, Camille Lellouche, Pierre de Maere et Jamie Miller.",
+        "Annoncé pour mercredi : le nom de l'élève qualifiée pour la tournée sera révélé en fin de quotidienne."
+      ],
+      "eleves": [
+        "cameron",
+        "melina",
+        "felix",
+        "kylian",
+        "leeloo",
+        "zoe",
+        "maud"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-8-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000235820.html"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-quels-eleves-ont-ete-elimines-a-l-issue-de-l-epreuve-de-danse"
+        },
+        {
+          "name": "Puremédias",
+          "url": "https://www.ozap.com/actu/star-academy-2026-on-connait-les-4-premiers-nommes-de-la-semaine-speciale-tournee/658336"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-zoe-oublie-ses-paroles-leeloo-et-maud-en-lice-pour-limmunite/"
+        },
+        {
+          "name": "Serieously",
+          "url": "https://serieously.ouest-france.fr/star-academy-2026-qui-va-decrocher-limmunite-et-obtenir-sa-place-pour-la-tournee-le-recap-des-evaluations-du-8-decembre"
+        }
+      ]
+    },
     {
       "id": "2026-12-07",
       "title": "Mosimann lance le marathon des évaluations, la tournée se joue en trois épreuves",
@@ -13,6 +70,7 @@
         "Les académiciens passent toute la soirée à préparer ces épreuves.",
         "Lydia termine son débrief du prime en visionnant le musical avec la troupe : elle l'a adoré et assure que toute l'équipe pédagogique est très fière.",
         "Elle félicite à nouveau Noémie pour son tableau des Misérables et salue le travail de Jonathan, qui a taillé sur mesure le tableau chanté-dansé d'Isabella.",
+        "Audience : 1,18 million de téléspectateurs et 12,7 % de part d'audience sur TF1 (pic à 1,7 million), en baisse de 1,2 point sur une semaine.",
         "Annoncé pour vendredi 11 décembre : le prime de la tournée, où le public éliminera un élève aux portes du Star Ac Tour."
       ],
       "eleves": [
@@ -37,6 +95,10 @@
         {
           "name": "AlloCiné",
           "url": "https://www.allocine.fr/tvactu/articles/article-1000235809.html"
+        },
+        {
+          "name": "Toutelatele",
+          "url": "https://toutelatele.ouest-france.fr/star-academy-le-marathon-decisif-pour-la-tournee-ce-que-tf1-a-prevu-192008"
         }
       ]
     },
