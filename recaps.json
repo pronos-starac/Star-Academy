@@ -1,6 +1,58 @@
 {
-  "updated": "2026-12-09T00:06:59+01:00",
+  "updated": "2026-12-09T19:59:59+01:00",
   "items": [
+    {
+      "id": "2026-12-09",
+      "title": "Leeloo décroche l'immunité et la tournée, Maud et Zoé rejoignent les nommés",
+      "tag": "nominations",
+      "nominees": [
+        "cameron",
+        "felix",
+        "kylian",
+        "maud",
+        "melina",
+        "zoe"
+      ],
+      "points": [
+        "Six nommés pour le prime de la tournée de vendredi : Cameron, Félix, Kylian, Maud, Mélina et Zoé ; seul le public vote, cinq d'entre eux décrocheront leur billet pour la tournée et le moins soutenu quittera le château.",
+        "En fin de quotidienne, Mosimann annonce que Leeloo remporte l'évaluation de chant : immunisée, elle rejoint Noémie et Isabella parmi les qualifiées pour la tournée 2027 ; Maud termine deuxième.",
+        "Devant Loïc Nottet, Lydia, Sofia et Mosimann, Leeloo revisite « Ma révérence » de Véronique Sanson, déjà chantée à son casting, en y ajoutant un passage en anglais de sa plume ; Lydia la trouve « extraordinaire » et Loïc Nottet dit avoir eu l'impression d'assister à un show.",
+        "Maud ouvre l'épreuve avec « Les étoiles » de Louane : Sofia salue l'application des conseils du cours, Lydia se dit très fière et Mosimann est touché.",
+        "Zoé, sur le même titre, oublie ses paroles et saute un couplet avant de ressortir en larmes ; le jury est déçu mais salue son courage d'être allée jusqu'au bout.",
+        "Dès le matin, les trois finalistes répètent tôt, Isabella accompagnant Leeloo au piano, et Loïc Nottet passe au château avant les évaluations.",
+        "Ladji et Sofia donnent un cours commun de sport et de chant inspiré du tennis, puis Sofia prend Cameron en cours particulier.",
+        "Case du calendrier de l'Avent : soirée raclette, puis séance de luge dans le parc.",
+        "Annoncés pour le prime de vendredi : Leeloo en duo avec Suzane sur « À la vie », Maud avec Camille Lellouche, Zoé avec Jamie Miller, Noémie et Isabella avec Vianney."
+      ],
+      "eleves": [
+        "leeloo",
+        "maud",
+        "zoe",
+        "cameron",
+        "felix",
+        "kylian",
+        "melina",
+        "isabella"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-9-decembre-2026-nominations-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-leeloo-immunisee-six-nommes-pour-cinq-places-vendredi/"
+        },
+        {
+          "name": "Serieously (Ouest-France)",
+          "url": "https://serieously.ouest-france.fr/nominations-star-academy-2026-qui-sont-les-six-eleves-nommes-ce-9-decembre/"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/star-academy-2026-leeloo-immunisee-pour-la-tournee/"
+        }
+      ]
+    },
     {
       "id": "2026-12-08",
       "title": "Marathon des évaluations : Cameron, Mélina, Félix et Kylian sortent, trois filles pour un ticket",
@@ -20,8 +72,8 @@
         "Leeloo, persuadée d'avoir raté sa danse et en larmes, termine pourtant première devant Zoé et Maud ; Jonathan juge Zoé indispensable pour la tournée, tandis que la prestation de Félix est jugée en dessous.",
         "Leeloo, Zoé et Maud se disputeront donc en chant la troisième place directe dans la tournée, avec l'immunité ; Lydia les fait travailler : Maud et Zoé sur « Les étoiles » de Louane, Leeloo sur « Ma révérence » de Véronique Sanson.",
         "Case du calendrier de l'Avent : des lettres de fans attendent les élèves dans leurs boîtes aux lettres.",
-        "Annoncés pour le prime de vendredi par Fanny et Philippine : Vianney, Jean-Louis Aubert, LP, Suzane, Nour, Camille Lellouche, Pierre de Maere et Jamie Miller.",
-        "Annoncé pour mercredi : le nom de l'élève qualifiée pour la tournée sera révélé en fin de quotidienne."
+        "Audience : 1,24 million de téléspectateurs et 13,6 % de part d'audience sur TF1, en hausse de 0,9 point sur la veille.",
+        "Annoncés pour le prime de vendredi par Fanny et Philippine : Vianney, Jean-Louis Aubert, LP, Suzane, Nour, Camille Lellouche, Pierre de Maere et Jamie Miller ; et pour mercredi, le nom de l'élève qualifiée pour la tournée, révélé en fin de quotidienne."
       ],
       "eleves": [
         "cameron",
@@ -54,8 +106,8 @@
           "url": "https://stephanelarue.com/star-academy-zoe-oublie-ses-paroles-leeloo-et-maud-en-lice-pour-limmunite/"
         },
         {
-          "name": "Viralmag",
-          "url": "https://viralmag.fr/melina-star-academy-2026-en-larmes-apres-son-evaluation/"
+          "name": "Puremédias (audiences)",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-eric-antoine-en-grande-forme-avec-la-roue-de-la-fortune-sur-m6-demain-nous-appartient-chute-sur-tf1/658358"
         }
       ]
     },
