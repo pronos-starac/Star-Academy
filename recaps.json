@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-10T00:06:53+01:00",
+  "updated": "2026-12-10T20:00:07+01:00",
   "items": [
+    {
+      "id": "2026-12-10",
+      "title": "Arnaud Tsamère et Charlotte Cardin surprennent le château à deux jours du prime de la tournée",
+      "tag": null,
+      "points": [
+        "Au lendemain du marathon des évaluations, Papy accueille Arnaud Tsamère pour le cours de théâtre : improvisation au programme, l'humoriste parle aux élèves de la tournée qui les attend et les invite à son Olympia de janvier 2028.",
+        "Tsamère s'attarde ensuite au château, discute avec chacun et étonne les académiciens par sa connaissance de l'émission, en racontant au passage son récent passage dans « Quotidien ».",
+        "Les six nommés – Cameron, Félix, Kylian, Maud, Mélina et Zoé – répètent avec Jonathan leur défi chorégraphié du prime, quand Charlotte Cardin débarque par surprise dans la salle de danse avant de passer un moment avec eux au château.",
+        "All-Access du directeur avec Marso et Jean Castel, compositeurs, auteurs et arrangeurs, venus travailler sur les compositions des élèves ; Marso a notamment collaboré avec Pierre Garnier.",
+        "Toute la troupe enchaîne les répétitions de ses chansons du prime, chacun des nommés espérant décrocher l'une des cinq places restantes dans la tournée.",
+        "Leeloo appelle sa mère, qui la félicite pour sa qualification dans la tournée.",
+        "Case du calendrier de l'Avent : un puzzle de la photo de classe, que Cameron et Leeloo s'appliquent à reconstituer.",
+        "Annoncé pour vendredi 11 décembre à 21h10 : le prime de la tournée, avancé d'un jour à cause de l'élection de Miss France 2027 le samedi."
+      ],
+      "eleves": [
+        "cameron",
+        "felix",
+        "kylian",
+        "maud",
+        "melina",
+        "zoe",
+        "leeloo"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-10-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/arnaud-tsamere-bluffe-la-star-academy-2026-et-yann-barthes/"
+        },
+        {
+          "name": "Série News",
+          "url": "https://www.serie-news.com/tnt/tf1/81469-sta-s14-2026-12-11-avant-10-12-2026/"
+        }
+      ]
+    },
     {
       "id": "2026-12-09",
       "title": "Leeloo décroche l'immunité et la tournée, Maud et Zoé rejoignent les nommés",
@@ -22,7 +60,8 @@
         "Dès le matin, les trois finalistes répètent tôt, Isabella accompagnant Leeloo au piano, et Loïc Nottet passe au château avant les évaluations.",
         "Ladji et Sofia donnent un cours commun de sport et de chant inspiré du tennis, puis Sofia prend Cameron en cours particulier.",
         "Case du calendrier de l'Avent : soirée raclette, puis séance de luge dans le parc.",
-        "Annoncés pour le prime de vendredi : Leeloo en duo avec Suzane sur « À la vie », Maud avec Camille Lellouche, Zoé avec Jamie Miller, Noémie et Isabella avec Vianney."
+        "Annoncés pour le prime de vendredi : Leeloo en duo avec Suzane sur « À la vie », Maud avec Camille Lellouche, Zoé avec Jamie Miller, Noémie et Isabella avec Vianney.",
+        "Audience : 1,23 million de téléspectateurs et 13,2 % de part d'audience sur TF1 (22,8 % des FRDA), en recul de 0,4 point sur la veille ; la rediffusion sur TFX signe son meilleur score avec 354 000 fidèles."
       ],
       "eleves": [
         "leeloo",
@@ -56,8 +95,8 @@
           "url": "https://www.parismatch.be/culture/programmes/2026/12/09/star-academy-la-belge-leeloo-immunisee-pour-la-tournee-elle-fait-le-buzz-avec-son-evaluation-de-chant-video-MGXM3ZIK5RBEXFOU4RO3NOYTLQ/"
         },
         {
-          "name": "L'Avenir",
-          "url": "https://www.lavenir.net/actu/discover/2026/12/09/la-belge-leeloo-fait-sensation-lors-de-son-evaluation-a-la-star-ac-loic-nottet-applaudit-une-masterclass-selon-papa-francois-pirette-FEVIYHRRLZEDDGB7CP654HB4RM/"
+          "name": "Puremédias (Ozap)",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-anne-elisabeth-lemoine-en-forme-avec-c-a-vous-record-pour-la-star-academy-sur-tfx/658361"
         }
       ]
     },
