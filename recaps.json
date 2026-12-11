@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-11T00:07:05+01:00",
+  "updated": "2026-12-11T20:00:10+01:00",
   "items": [
+    {
+      "id": "2026-12-11",
+      "title": "Duos en répétition, anciens de la tournée de retour et lettres d'adieu avant le prime de la tournée",
+      "tag": null,
+      "points": [
+        "Dernière journée de préparation avant le prime de la tournée : direction le studio 217, où les élèves répètent sur le plateau avec plusieurs anciens de la tournée de la promo 2025, Bastiaan, Victor, Léa, Ambre et Théo P.",
+        "Camille Lellouche retrouve Maud pour mettre au point leur duo sur « Ne me jugez pas ».",
+        "Sur le plateau, Kylian répète à son tour le duo qu'il chantera avec Pierre de Maere.",
+        "Déjà qualifiées pour la tournée, Isabella et Noémie suivent un cours d'expression scénique avec Lydia puis une séance de sport avec Ladji.",
+        "Au château, les deux filles cuisinent une poutine pour faire plaisir au Québécois Félix.",
+        "Moment de complicité entre Félix et Kylian, qui se chamaillent sur leurs abdominaux : Kylian assure en avoir eu avant le château, Félix en doute, et la dispute se termine en bises.",
+        "Case du calendrier de l'Avent : les académiciens peuvent enfin écouter l'album de leur promo.",
+        "En fin de soirée, les six nommés écrivent leurs lettres d'adieu et les glissent dans les boîtes aux lettres.",
+        "Annoncé pour ce vendredi à 21h10 sur TF1 : le prime de la tournée, où le public sauvera cinq des six nommés (Cameron, Félix, Kylian, Maud, Mélina et Zoé)."
+      ],
+      "eleves": [
+        "maud",
+        "kylian",
+        "felix",
+        "isabella",
+        "noemie"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-11-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Free (portail)",
+          "url": "https://portail.free.fr/divertissement/television/star-academy-ferme-ta-geule-felix-et-kylian-se-chamaillent-avant-le-prime-de-la-tournee"
+        },
+        {
+          "name": "Série News",
+          "url": "https://www.serie-news.com/tnt/tf1/81898-sta-s14-2026-12-11-nomines-11-12-2026/"
+        }
+      ]
+    },
     {
       "id": "2026-12-10",
       "title": "Arnaud Tsamère et Charlotte Cardin surprennent le château à deux jours du prime de la tournée",
@@ -14,6 +51,7 @@
         "Toute la troupe enchaîne les répétitions de ses chansons du prime, chacun des nommés espérant décrocher l'une des cinq places restantes dans la tournée.",
         "Leeloo appelle sa mère, qui la félicite pour sa qualification dans la tournée.",
         "Case du calendrier de l'Avent : un puzzle de la photo de classe, que Cameron et Leeloo s'appliquent à reconstituer.",
+        "Audience : 1,29 million de téléspectateurs sur TF1 (14,3 % de part d'audience, +1,1 point sur la veille) et 30,9 % des femmes responsables des achats ; la rediffusion de 19h sur TFX réunit 168 000 curieux.",
         "Annoncé pour vendredi 11 décembre à 21h10 : le prime de la tournée, avancé d'un jour à cause de l'élection de Miss France 2027 le samedi."
       ],
       "eleves": [
@@ -45,6 +83,10 @@
         {
           "name": "Noovo Moi",
           "url": "https://www.noovomoi.ca/en-vedette/article/voyez-les-repetitions-de-charlotte-cardin-et-felix-pour-la-star-academy-en-france/"
+        },
+        {
+          "name": "Puremédias",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-record-pour-tout-le-monde-a-son-mot-a-dire-avec-bruno-guillon-et-sidonie-bonnec-sur-france-2/658400"
         }
       ]
     },
