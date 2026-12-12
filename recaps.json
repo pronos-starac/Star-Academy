@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-11T20:00:10+01:00",
+  "updated": "2026-12-12T19:59:44+01:00",
   "items": [
+    {
+      "id": "2026-12-12",
+      "title": "Kylian éliminé aux portes de la tournée, son « adieu » sur un simple post-it",
+      "tag": null,
+      "primeOut": [
+        "kylian"
+      ],
+      "points": [
+        "Retour sur le prime de la tournée : le public sauve Mélina, Cameron, Félix, Maud et Zoé, et Kylian, seul des six nommés à ne pas être retenu, quitte le château sans billet pour le Star Ac' Tour 2027.",
+        "Les huit qualifiés pour la tournée sont donc Isabella, Noémie, Leeloo, Mélina, Cameron, Félix, Maud et Zoé.",
+        "Avant le direct, la journée de vendredi au studio 217 : les élèves répètent le défi danse avec Charlotte Cardin et Jonathan, Zoé travaille son duo avec Jamie Miller et Félix rencontre Jean-Louis Aubert ; le parrain Vianney fait aussi son retour.",
+        "Le prime s'ouvre sur un medley de la tournée chanté avec des anciens de la promo 2025 : Ambre, Léa, Victor, Théo P., Anouk et Bastiaan.",
+        "Au moment du verdict, Kylian retient ses larmes face à un Félix sonné, puis rassure ses camarades en relativisant et en plaisantant sur les affaires qu'il laisse au château ; il avoue ne pas avoir écrit de lettre.",
+        "Dans le bus du retour, l'ambiance oscille entre la joie de partir en tournée et la tristesse du départ de Kylian.",
+        "À l'arrivée, la sonnerie du calendrier de l'Avent annonce le retour du lutin farceur, pour le plus grand bonheur de Cameron ; la troupe débriefe ensuite le prime autour de sushis.",
+        "Félix va chercher la lettre de Kylian… qui se résume à un post-it ; son binôme a aussi caché derrière la photo de groupe des escaliers un cliché de Félix faisant un geste obscène, ce qui fait rire tout le monde.",
+        "Félix, très affecté par le départ de son acolyte, va se coucher le cœur lourd.",
+        "Hors du château, la répétitrice Fanny Delaigue salue Kylian sur les réseaux sociaux, et de nombreux internautes regrettent son élimination."
+      ],
+      "eleves": [
+        "kylian",
+        "felix",
+        "cameron",
+        "zoe"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-12-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Purebreak",
+          "url": "https://www.purebreak.com/news/cest-incomprehensible-kylian-elimine-de-la-star-academy-juste-avant-la-tournee-les-internautes-depites/267071"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-je-ne-vais-pas-mourir-kylian-rassure-les-eleves-apres-sa-sortie/"
+        },
+        {
+          "name": "Femin Actu",
+          "url": "https://www.feminactu.com/2026/12/prime-star-academy-du-11-decembre/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/medias/2026/12/12/tu-vas-manquer-au-chateau-la-repetitrice-fanny-delaigue-adresse-de-tendres-mots-a-kylian-elimine-de-la-star-academy-4XPFY4BPOVH3VOQLWX4X4JCEYU/"
+        }
+      ]
+    },
     {
       "id": "2026-12-11",
       "title": "Duos en répétition, anciens de la tournée de retour et lettres d'adieu avant le prime de la tournée",
