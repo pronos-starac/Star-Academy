@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-12T19:59:44+01:00",
+  "updated": "2026-12-13T19:59:50+01:00",
   "items": [
+    {
+      "id": "2026-12-13",
+      "title": "Avec Vianney auprès d'enfants malades, Félix encore secoué par le départ de Kylian",
+      "tag": null,
+      "points": [
+        "Les académiciens prennent le bus pour retrouver leur parrain Vianney dans un hôpital parisien, où ils rencontrent des enfants qui se battent contre le cancer, en partenariat avec l'association Imagine for Margo.",
+        "Les élèves sont bouleversés et admiratifs devant le courage des jeunes patients ; la visite se termine en chanson avec Vianney.",
+        "Félix, qui se dit encore « fébrile » depuis le départ de son binôme Kylian, est d'autant plus ému par cette rencontre : il pense à ses parents et à son petit frère et juge la situation « complètement injuste ».",
+        "De retour au château, il appelle sa petite amie au Québec, qui le réconforte, lui rappelle qu'il n'a pas à se sentir coupable et qu'il partira bientôt en tournée ; il finit blotti sous une couette dans le canapé.",
+        "Le calendrier de l'Avent sonne : les élèves reçoivent de quoi préparer des biscuits de Noël et se mettent aussitôt aux fourneaux.",
+        "Au débrief du dimanche, Lydia est exceptionnellement rejointe par Sofia, qui donne aux huit qualifiés de nombreux conseils sur le medley de la tournée et leur demande d'être plus exigeants envers eux-mêmes.",
+        "Sofia juge leurs attaques vocales trop timides : un premier mot hésitant fragilise toute la phrase, et sur la tournée il n'y aura pas de seconde prise comme sur un plateau télé.",
+        "Félix est particulièrement visé : Sofia le trouve « en sous-régime », insiste sur la justesse dont il aura besoin pour la tournée et lui fait reprendre un passage sur le moment."
+      ],
+      "eleves": [
+        "felix",
+        "kylian"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-13-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Viral Mag",
+          "url": "https://viralmag.fr/sofia-morgavi-recadre-les-eleves-star-academy/"
+        },
+        {
+          "name": "Femme Actuelle (via Headtopics)",
+          "url": "https://fr.headtopics.com/news/felix-star-academy-bouleverse-par-le-depart-de-kylian-90707491"
+        },
+        {
+          "name": "Gossip Addict",
+          "url": "https://www.gossip-addict.com/fr/article/general/felix-star-academy-mis-en-garde-par-sofia-morgavi-sur-ses-difficultes-techniques-avant-la-tournee-la-justesse-il-nous-la-faut-maintenant/6b1ed9ea77c73a34130d1cf1"
+        }
+      ]
+    },
     {
       "id": "2026-12-12",
       "title": "Kylian éliminé aux portes de la tournée, son « adieu » sur un simple post-it",
@@ -18,7 +55,7 @@
         "À l'arrivée, la sonnerie du calendrier de l'Avent annonce le retour du lutin farceur, pour le plus grand bonheur de Cameron ; la troupe débriefe ensuite le prime autour de sushis.",
         "Félix va chercher la lettre de Kylian… qui se résume à un post-it ; son binôme a aussi caché derrière la photo de groupe des escaliers un cliché de Félix faisant un geste obscène, ce qui fait rire tout le monde.",
         "Félix, très affecté par le départ de son acolyte, va se coucher le cœur lourd.",
-        "Hors du château, la répétitrice Fanny Delaigue salue Kylian sur les réseaux sociaux, et de nombreux internautes regrettent son élimination."
+        "Hors du château, la répétitrice Fanny Delaigue salue Kylian sur les réseaux sociaux, et de nombreux internautes regrettent son élimination ; côté audiences, cette quotidienne du samedi a réuni 914 000 téléspectateurs sur TF1 (10,5 % de part d'audience, 23 % chez les femmes responsables des achats de moins de 50 ans)."
       ],
       "eleves": [
         "kylian",
@@ -46,6 +83,10 @@
         {
           "name": "Paris Match Belgique",
           "url": "https://www.parismatch.be/culture/medias/2026/12/12/tu-vas-manquer-au-chateau-la-repetitrice-fanny-delaigue-adresse-de-tendres-mots-a-kylian-elimine-de-la-star-academy-4XPFY4BPOVH3VOQLWX4X4JCEYU/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
