@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:59:50+01:00",
+  "updated": "2026-12-14T00:06:17+01:00",
   "items": [
     {
       "id": "2026-12-13",
@@ -13,11 +13,13 @@
         "Le calendrier de l'Avent sonne : les élèves reçoivent de quoi préparer des biscuits de Noël et se mettent aussitôt aux fourneaux.",
         "Au débrief du dimanche, Lydia est exceptionnellement rejointe par Sofia, qui donne aux huit qualifiés de nombreux conseils sur le medley de la tournée et leur demande d'être plus exigeants envers eux-mêmes.",
         "Sofia juge leurs attaques vocales trop timides : un premier mot hésitant fragilise toute la phrase, et sur la tournée il n'y aura pas de seconde prise comme sur un plateau télé.",
-        "Félix est particulièrement visé : Sofia le trouve « en sous-régime », insiste sur la justesse dont il aura besoin pour la tournée et lui fait reprendre un passage sur le moment."
+        "Félix est particulièrement visé : Sofia le trouve « en sous-régime », insiste sur la justesse dont il aura besoin pour la tournée et lui fait reprendre un passage sur le moment.",
+        "Pendant ce débrief, Noémie estime que la promo ne se donne pas toujours à fond et dit compter sur la tournée pour gagner en assurance."
       ],
       "eleves": [
         "felix",
-        "kylian"
+        "kylian",
+        "noemie"
       ],
       "sources": [
         {
@@ -35,6 +37,10 @@
         {
           "name": "Gossip Addict",
           "url": "https://www.gossip-addict.com/fr/article/general/felix-star-academy-mis-en-garde-par-sofia-morgavi-sur-ses-difficultes-techniques-avant-la-tournee-la-justesse-il-nous-la-faut-maintenant/6b1ed9ea77c73a34130d1cf1"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-sofia-morgavi-juge-faiblardes-les-attaques-des-8-eleves-de-la-tournee/"
         }
       ]
     },
