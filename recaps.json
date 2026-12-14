@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-14T00:06:17+01:00",
+  "updated": "2026-12-14T20:00:08+01:00",
   "items": [
+    {
+      "id": "2026-12-14",
+      "title": "Semaine du défi des profs : dernière immunité, deux nommés et paroles par cœur aux évaluations",
+      "tag": null,
+      "points": [
+        "Mosimann lance la semaine du défi des profs : le prime de samedi réunira le dernier top 3 et la dernière immunité de la saison, le top 3 s'affrontant sur des défis imposés par les professeurs, et il n'y aura plus que deux nommés.",
+        "Pour les évaluations de mardi, chaque élève choisit une chanson censée montrer ses progrès, parmi sept titres imposés (Bourvil, Miki, Alex Warren, Oria, Hoobastank, Vanessa Carlton, Stephan Eicher), avec de la danse ou du théâtre à intégrer ; nouveauté, les paroles devront être sues par cœur.",
+        "Les académiciens écoutent les titres, font leur choix et se mettent aussitôt à répéter ; Félix travaille « Fever Dream » d'Alex Warren, titre aussi retenu par Zoé, qui dit ne pas avoir eu le choix tant les autres chansons comptent de paroles.",
+        "Suite du débrief du prime avec Lydia et Sofia : le trio Noémie, Isabella et Leeloo est félicité pour son autoportrait malgré un moment de flottement, et Sofia demande à Noémie d'oser une interprétation « plus sale ».",
+        "Maud reconnaît des départs trop timides sur son duo avec Camille Lellouche ; Sofia approuve et lui conseille de sortir de son registre habituel.",
+        "Les duos de Félix avec Jean-Louis Aubert et de Zoé avec Jamie Miller sont salués ; Cameron, peu à l'aise techniquement sur son solo, est rassuré par les profs qui soulignent la difficulté du morceau.",
+        "Inquiète pour les évaluations et chamboulée par les remarques de Sofia, Noémie appelle sa mère.",
+        "Cameron endosse avec un plaisir d'enfant le rôle du lutin farceur et prépare ses farces dans le château.",
+        "Le calendrier de l'Avent offre aux élèves un kit de bien-être et de massages.",
+        "Annoncé pour mardi : une masterclass de Sofia avec la chanteuse Suzanne, puis un showcase de la promo sur des titres de Céline Dion dans un théâtre parisien."
+      ],
+      "eleves": [
+        "noemie",
+        "felix",
+        "zoe",
+        "maud",
+        "cameron",
+        "isabella",
+        "leeloo"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-14-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000237030.html"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-mosimann-exige-les-paroles-par-coeur-aux-evaluations-de-mardi/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-felix-travaille-fever-dream-un-des-7-titres-imposes-mardi/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-le-lutin-farceur-du-calendrier-de-lavent-revient-cameron-en-vedette/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13",
       "title": "Avec Vianney auprès d'enfants malades, Félix encore secoué par le départ de Kylian",
