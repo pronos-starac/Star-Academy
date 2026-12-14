@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:00:08+01:00",
+  "updated": "2026-12-15T00:06:53+01:00",
   "items": [
     {
       "id": "2026-12-14",
@@ -8,14 +8,14 @@
       "points": [
         "Mosimann lance la semaine du défi des profs : le prime de samedi réunira le dernier top 3 et la dernière immunité de la saison, le top 3 s'affrontant sur des défis imposés par les professeurs, et il n'y aura plus que deux nommés.",
         "Pour les évaluations de mardi, chaque élève choisit une chanson censée montrer ses progrès, parmi sept titres imposés (Bourvil, Miki, Alex Warren, Oria, Hoobastank, Vanessa Carlton, Stephan Eicher), avec de la danse ou du théâtre à intégrer ; nouveauté, les paroles devront être sues par cœur.",
-        "Les académiciens écoutent les titres, font leur choix et se mettent aussitôt à répéter ; Félix travaille « Fever Dream » d'Alex Warren, titre aussi retenu par Zoé, qui dit ne pas avoir eu le choix tant les autres chansons comptent de paroles.",
+        "Les académiciens écoutent les titres, font leur choix et se mettent aussitôt à répéter ; Félix travaille « Fever Dream » d'Alex Warren, titre aussi retenu par Zoé, qui dit ne pas avoir eu le choix tant les autres chansons comptent de paroles ; Zoé, qui avait oublié ses paroles aux évaluations précédentes, révise même sous un masque d'argile.",
         "Suite du débrief du prime avec Lydia et Sofia : le trio Noémie, Isabella et Leeloo est félicité pour son autoportrait malgré un moment de flottement, et Sofia demande à Noémie d'oser une interprétation « plus sale ».",
         "Maud reconnaît des départs trop timides sur son duo avec Camille Lellouche ; Sofia approuve et lui conseille de sortir de son registre habituel.",
         "Les duos de Félix avec Jean-Louis Aubert et de Zoé avec Jamie Miller sont salués ; Cameron, peu à l'aise techniquement sur son solo, est rassuré par les profs qui soulignent la difficulté du morceau.",
         "Inquiète pour les évaluations et chamboulée par les remarques de Sofia, Noémie appelle sa mère.",
         "Cameron endosse avec un plaisir d'enfant le rôle du lutin farceur et prépare ses farces dans le château.",
         "Le calendrier de l'Avent offre aux élèves un kit de bien-être et de massages.",
-        "Annoncé pour mardi : une masterclass de Sofia avec la chanteuse Suzanne, puis un showcase de la promo sur des titres de Céline Dion dans un théâtre parisien."
+        "Annoncé pour mardi : une masterclass de Sofia avec la chanteuse Suzanne, puis un showcase de la promo sur six titres de Céline Dion au Théâtre Libre, à Paris, pour la sortie de leur album de reprises."
       ],
       "eleves": [
         "noemie",
@@ -46,6 +46,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-le-lutin-farceur-du-calendrier-de-lavent-revient-cameron-en-vedette/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-zoe-revise-sous-un-masque-dargile-evaluee-sans-paroles-mardi/"
         }
       ]
     },
@@ -62,12 +66,14 @@
         "Au débrief du dimanche, Lydia est exceptionnellement rejointe par Sofia, qui donne aux huit qualifiés de nombreux conseils sur le medley de la tournée et leur demande d'être plus exigeants envers eux-mêmes.",
         "Sofia juge leurs attaques vocales trop timides : un premier mot hésitant fragilise toute la phrase, et sur la tournée il n'y aura pas de seconde prise comme sur un plateau télé.",
         "Félix est particulièrement visé : Sofia le trouve « en sous-régime », insiste sur la justesse dont il aura besoin pour la tournée et lui fait reprendre un passage sur le moment.",
-        "Pendant ce débrief, Noémie estime que la promo ne se donne pas toujours à fond et dit compter sur la tournée pour gagner en assurance."
+        "Pendant ce débrief, Noémie estime que la promo ne se donne pas toujours à fond et dit compter sur la tournée pour gagner en assurance.",
+        "Sofia fait de Cameron son coup de cœur du prime : elle salue l'émotion naturelle de son phrasé, une plainte instinctive à garder sans la surjouer, et estime que son problème de respiration semble réglé."
       ],
       "eleves": [
         "felix",
         "kylian",
-        "noemie"
+        "noemie",
+        "cameron"
       ],
       "sources": [
         {
@@ -89,6 +95,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-sofia-morgavi-juge-faiblardes-les-attaques-des-8-eleves-de-la-tournee/"
+        },
+        {
+          "name": "Viral Mag",
+          "url": "https://viralmag.fr/sofia-morgavi-surprend-cameron-a-la-star-academy-2026/"
         }
       ]
     },
