@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-15T00:06:53+01:00",
+  "updated": "2026-12-15T20:00:10+01:00",
   "items": [
+    {
+      "id": "2026-12-15",
+      "title": "Suzane s'invite au cours de chant, les invités du prime dévoilés avant les évaluations",
+      "tag": null,
+      "points": [
+        "La journée s'ouvre sur un cours de chant exceptionnel : comme Sofia l'avait annoncé la veille, la chanteuse Suzane la rejoint au château ; après des vocalises, les élèves interprètent son titre « Virile ».",
+        "Fanny et Philippine reviennent ensuite pour annoncer les invités du prime « défi des profs » de samedi : James Blunt, Garou, Amel Bent, Julien Clerc et la troupe de la comédie musicale « Roméo et Juliette ».",
+        "Les académiciens répètent avec Fanny et Philippine les titres de Céline Dion du showcase au Théâtre Libre, à Paris, organisé pour la sortie de l'album de reprises de la promo.",
+        "Cours de danse avec Jonathan, accompagné pour l'occasion de la danseuse classique Victoria Dauberville.",
+        "En fin de journée, chacun peaufine sa prestation pour les évaluations, paroles apprises par cœur : tous visent le dernier top 3 de la saison et veulent surtout éviter l'une des deux places de nommés.",
+        "La sonnerie du calendrier de l'Avent apporte les fameux pulls moches de Noël, de quoi finir la soirée dans la bonne humeur.",
+        "Annoncé pour mercredi : le classement des évaluations et le nom des deux nommés, qui affronteront le vote du public samedi."
+      ],
+      "eleves": [],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-15-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-cameron-lance-jai-gagne-pour-sofia-morgavi-suzane-en-masterclass/"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-voici-les-invites-du-prime-defis-des-profs-ce-samedi-19-decembre"
+        },
+        {
+          "name": "ActuaNews",
+          "url": "https://actuanews.fr/2026/12/15/star-academy-2026-james-blunt-garou-amel-bent-un-casting-prestigieux-et-de-nouvelles-regles-pour-le-prochain-prime/"
+        }
+      ]
+    },
     {
       "id": "2026-12-14",
       "title": "Semaine du défi des profs : dernière immunité, deux nommés et paroles par cœur aux évaluations",
