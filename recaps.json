@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:00:10+01:00",
+  "updated": "2026-12-16T00:06:55+01:00",
   "items": [
     {
       "id": "2026-12-15",
@@ -46,8 +46,8 @@
         "Maud reconnaît des départs trop timides sur son duo avec Camille Lellouche ; Sofia approuve et lui conseille de sortir de son registre habituel.",
         "Les duos de Félix avec Jean-Louis Aubert et de Zoé avec Jamie Miller sont salués ; Cameron, peu à l'aise techniquement sur son solo, est rassuré par les profs qui soulignent la difficulté du morceau.",
         "Inquiète pour les évaluations et chamboulée par les remarques de Sofia, Noémie appelle sa mère.",
-        "Cameron endosse avec un plaisir d'enfant le rôle du lutin farceur et prépare ses farces dans le château.",
-        "Le calendrier de l'Avent offre aux élèves un kit de bien-être et de massages.",
+        "Cameron endosse avec un plaisir d'enfant le rôle du lutin farceur et prépare ses farces dans le château ; le calendrier de l'Avent offre aux élèves un kit de bien-être et de massages.",
+        "Audience : 1,22 million de téléspectateurs sur TF1 (13,5 % de part d'audience), en hausse de 0,8 point sur une semaine.",
         "Annoncé pour mardi : une masterclass de Sofia avec la chanteuse Suzanne, puis un showcase de la promo sur six titres de Céline Dion au Théâtre Libre, à Paris, pour la sortie de leur album de reprises."
       ],
       "eleves": [
@@ -65,10 +65,6 @@
           "url": "https://www.stars-actu.fr/2026/12/star-academy-du-14-decembre-2026-resume-et-replay-de-la-quotidienne/"
         },
         {
-          "name": "AlloCiné",
-          "url": "https://www.allocine.fr/tvactu/articles/article-1000237030.html"
-        },
-        {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-mosimann-exige-les-paroles-par-coeur-aux-evaluations-de-mardi/"
         },
@@ -83,6 +79,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-zoe-revise-sous-un-masque-dargile-evaluee-sans-paroles-mardi/"
+        },
+        {
+          "name": "Puremédias",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-record-pour-demain-nous-appartient-sur-tf1-4-mariages-pour-1-lune-de-miel-fait-mieux-que-la-rediffusion-de-la-star-academy-sur-tfx/658456"
         }
       ]
     },
