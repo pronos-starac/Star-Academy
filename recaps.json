@@ -1,6 +1,57 @@
 {
-  "updated": "2026-12-16T00:06:55+01:00",
+  "updated": "2026-12-16T20:00:04+01:00",
   "items": [
+    {
+      "id": "2026-12-16",
+      "title": "Félix et Mélina nommés après des évaluations par cœur, Kylian surprend au showcase",
+      "tag": "nominations",
+      "nominees": [
+        "felix",
+        "melina"
+      ],
+      "points": [
+        "Verdict en fin de quotidienne : Félix et Mélina, derniers du classement des évaluations, sont les deux nommés de la semaine ; le public décidera samedi lequel des deux reste au château.",
+        "Mélina, sur « Ça pik un peu quand même » de Miki avec une introduction théâtrale, oublie ses paroles, demande à recommencer, les perd de nouveau et sort en larmes ; pour les profs, c'est le stress son pire ennemi, Sofia jugeant aussi le texte trop long et la prise de risque excessive.",
+        "Félix, sur « Fever Dream » d'Alex Warren, laisse les profs partagés : Mosimann émet une réserve sur la justesse, Sofia trouve que sa note aiguë manque de hauteur et Jonathan juge la prestation trop petite.",
+        "Zoé, sur le même titre, enthousiasme les professeurs : Sofia parle d'une « lumière », Jonathan se dit fier d'elle et Mosimann la range parmi ses évaluations préférées.",
+        "Isabella bluffe avec « Soirée mondaine » d'Oria, mêlant chant et danse : Sofia la trouve extraordinaire, Jonathan et Mosimann sont conquis.",
+        "Noémie réussit « The Reason » de Hoobastank, saluée pour ses progrès par Mosimann et pour son engagement corporel par Jonathan, même si elle a gardé ses paroles sous les yeux malgré la consigne.",
+        "Cameron s'accompagne pour la première fois à la guitare sur « La Tendresse » de Bourvil, Maud chante « Adieu Tchin Tchin » de Juliette Armanet et Leeloo, sur le même titre de Miki que Mélina, ravit Jonathan et Lydia.",
+        "Le soir, direction le Théâtre Libre à Paris pour le showcase de l'album de reprises de Céline Dion : rencontre avec le public, lancement par Nikos, puis final sur l'hymne de la promo.",
+        "Surprise de la soirée : Antoine, Morgan et Kylian font leur retour, et Félix, très ému, se précipite dans les bras de son ancien binôme.",
+        "Annoncé pour samedi 19 décembre : le prime « défi des profs », avec la dernière immunité de la saison disputée par le top 3 et l'élimination de Félix ou Mélina."
+      ],
+      "eleves": [
+        "felix",
+        "melina",
+        "zoe",
+        "isabella",
+        "noemie",
+        "kylian"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-16-decembre-2026-nominations-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Serieously (Ouest-France)",
+          "url": "https://serieously.ouest-france.fr/nominations-star-academy-2026-qui-sont-les-deux-eleves-nommes-ce-16-decembre/"
+        },
+        {
+          "name": "Purebreak",
+          "url": "https://www.purebreak.com/news/star-academy-voici-les-deux-eleves-nommes-cette-semaine-cinq-jours-apres-le-prime-tournee/267104"
+        },
+        {
+          "name": "ActuaNews",
+          "url": "https://actuanews.fr/2026/12/16/star-academy-isabella-impressionne-melina-seffondre-noemie-en-danger-notre-classement-complet-des-huit-evaluations/"
+        },
+        {
+          "name": "Viral Mag",
+          "url": "https://viralmag.fr/felix-et-kylian-reunis-surprise-a-la-star-academy-2026/"
+        }
+      ]
+    },
     {
       "id": "2026-12-15",
       "title": "Suzane s'invite au cours de chant, les invités du prime dévoilés avant les évaluations",
@@ -12,7 +63,8 @@
         "Cours de danse avec Jonathan, accompagné pour l'occasion de la danseuse classique Victoria Dauberville.",
         "En fin de journée, chacun peaufine sa prestation pour les évaluations, paroles apprises par cœur : tous visent le dernier top 3 de la saison et veulent surtout éviter l'une des deux places de nommés.",
         "La sonnerie du calendrier de l'Avent apporte les fameux pulls moches de Noël, de quoi finir la soirée dans la bonne humeur.",
-        "Annoncé pour mercredi : le classement des évaluations et le nom des deux nommés, qui affronteront le vote du public samedi."
+        "Annoncé pour mercredi : le classement des évaluations et le nom des deux nommés, qui affronteront le vote du public samedi.",
+        "Audience : 1,1 million de téléspectateurs pour cet épisode, soit 12,7 % de part de marché et 27,8 % auprès des femmes responsables des achats de moins de 50 ans."
       ],
       "eleves": [],
       "sources": [
@@ -31,6 +83,10 @@
         {
           "name": "ActuaNews",
           "url": "https://actuanews.fr/2026/12/15/star-academy-2026-james-blunt-garou-amel-bent-un-casting-prestigieux-et-de-nouvelles-regles-pour-le-prochain-prime/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
