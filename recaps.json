@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-16T20:00:04+01:00",
+  "updated": "2026-12-17T20:00:39+01:00",
   "items": [
+    {
+      "id": "2026-12-17",
+      "title": "Noémie, Zoé et Isabella forment le dernier top 3, les défis des profs dévoilés",
+      "tag": null,
+      "immCands": [
+        "noemie",
+        "zoe",
+        "isabella"
+      ],
+      "points": [
+        "Mosimann vient au château dévoiler le classement de la semaine : Noémie termine première devant Zoé et Isabella, le dernier top 3 de la saison, qui se disputera l'immunité samedi lors du prime « défi des profs ».",
+        "Chacune est défiée par un professeur : Sofia en chant pour Noémie, Jonathan en danse pour Zoé et Papy en théâtre pour Isabella.",
+        "En bas du classement, Félix et Mélina restent les deux nommés : Mélina dit s'y être attendue, tandis que Félix accuse le coup.",
+        "Fanny et Philippine précisent les défis : Noémie s'attaquera à une chanson de Starmania, Zoé à un nouveau tableau chanté et dansé, et Isabella à un tableau d'excellence en théâtre sur Jacques Brel, avec Cameron en figurant.",
+        "En répétition, Sofia pousse Noémie vers une interprétation rock, avec plus de dédain et de rugosité dans la voix ; quand la prof l'interroge sur sa coiffure, Noémie promet de « se décoiffer ».",
+        "La quotidienne s'ouvre sur un atelier doublage mené par Marine, gagnante de la saison 2024, venue avec l'humoriste Louis Cattelat et la comédienne Barbara Tissier, autour du film d'animation « Angry Birds » qu'ils ont doublé.",
+        "Annoncé pour samedi : Félix chantera avec Garou, Mélina avec Amel Bent, Leeloo avec James Blunt, Cameron avec Julien Clerc, Zoé et Noémie avec la troupe de « Roméo et Juliette » ; Maud présentera son autoportrait et un medley de Noël réunira Isabella, Maud, Leeloo et Noémie.",
+        "Le soir, Adèle Castillon et Eva, les deux « grandes sœurs » de la promo, passent la soirée au château : place à une soirée crêpes et détente."
+      ],
+      "eleves": [
+        "noemie",
+        "zoe",
+        "isabella",
+        "felix",
+        "melina",
+        "cameron"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-17-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Viral Mag",
+          "url": "https://viralmag.fr/noemie-top-3-star-academy-defi-rock-qui-fait-trembler/"
+        },
+        {
+          "name": "Gossip-Addict",
+          "url": "https://www.gossip-addict.com/fr/article/general/star-academy-voici-le-top-3-de-la-semaine/6b242a6877c73a34130d3a0b"
+        },
+        {
+          "name": "CGTV",
+          "url": "https://www.cg-tv.com/articles/star-academy-nommes-et-top-3-ce-qui-attend-les-eleves-lors-du-prime-du-19-decembre"
+        },
+        {
+          "name": "Serieously (Ouest-France)",
+          "url": "https://serieously.ouest-france.fr/star-academy-2026-qui-est-dans-le-top-3-quels-eleves-vont-saffronter-pour-une-immunite-au-prime-du-19-decembre/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-marine-refait-son-train-au-chateau-et-lache-je-naurais-pas-du/"
+        }
+      ]
+    },
     {
       "id": "2026-12-16",
       "title": "Félix et Mélina nommés après des évaluations par cœur, Kylian surprend au showcase",
@@ -17,9 +71,9 @@
         "Isabella bluffe avec « Soirée mondaine » d'Oria, mêlant chant et danse : Sofia la trouve extraordinaire, Jonathan et Mosimann sont conquis.",
         "Noémie réussit « The Reason » de Hoobastank, saluée pour ses progrès par Mosimann et pour son engagement corporel par Jonathan, même si elle a gardé ses paroles sous les yeux malgré la consigne.",
         "Cameron s'accompagne pour la première fois à la guitare sur « La Tendresse » de Bourvil, Maud chante « Adieu Tchin Tchin » de Juliette Armanet et Leeloo, sur le même titre de Miki que Mélina, ravit Jonathan et Lydia.",
-        "Le soir, direction le Théâtre Libre à Paris pour le showcase de l'album de reprises de Céline Dion : rencontre avec le public, lancement par Nikos, puis final sur l'hymne de la promo.",
-        "Surprise de la soirée : Antoine, Morgan et Kylian font leur retour, et Félix, très ému, se précipite dans les bras de son ancien binôme.",
-        "Annoncé pour samedi 19 décembre : le prime « défi des profs », avec la dernière immunité de la saison disputée par le top 3 et l'élimination de Félix ou Mélina."
+        "Le soir, direction le Théâtre Libre à Paris pour le showcase de l'album de reprises de Céline Dion : rencontre avec le public, lancement par Nikos, final sur l'hymne de la promo, et surprise avec le retour d'Antoine, Morgan et Kylian, Félix se précipitant, très ému, dans les bras de son ancien binôme.",
+        "Annoncé pour samedi 19 décembre : le prime « défi des profs », avec la dernière immunité de la saison disputée par le top 3 et l'élimination de Félix ou Mélina.",
+        "Audience : 1,25 million de téléspectateurs pour cet épisode, soit 13,3 % de part d'audience, en hausse de 0,6 point."
       ],
       "eleves": [
         "felix",
@@ -49,6 +103,10 @@
         {
           "name": "Viral Mag",
           "url": "https://viralmag.fr/felix-et-kylian-reunis-surprise-a-la-star-academy-2026/"
+        },
+        {
+          "name": "Puremédias (Ozap)",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-quel-score-pour-la-finale-de-coupe-intercontinale-remportee-par-le-psg-et-diffusee-a-la-place-de-la-roue-de-la-fortune-et-tous-en-cuisine-sur-m6/658498"
         }
       ]
     },
