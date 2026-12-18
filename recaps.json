@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-17T20:00:39+01:00",
+  "updated": "2026-12-18T20:00:15+01:00",
   "items": [
+    {
+      "id": "2026-12-18",
+      "title": "Veille du défi des profs : Zoé tremble sur « It's Raining Men », Amel Bent mène l'enquête",
+      "tag": null,
+      "points": [
+        "Zoé apprend avec Jonathan la chorégraphie de son tableau chanté et dansé sur « It's Raining Men » des Weather Girls : acrobaties, équilibres sur une plateforme et enchaînements rapides, le tout en chantant.",
+        "Dès les premiers essais, Zoé craque : elle confie à Noémie sa peur du vertige et sa fatigue ; Noémie la rassure, et Jonathan lui assure que, toutes saisons confondues, elle est la seule capable de relever ce défi.",
+        "Au théâtre, Papy fait répéter à Isabella son défi pour le prime, avec Cameron en figurant.",
+        "Lydia débriefe avec Félix et Mélina leurs évaluations et leur nomination, puis les deux nommés répètent leurs chansons pour samedi.",
+        "Lors du « All Access » du directeur, les académiciens retravaillent leurs compositions avec des professionnels ; ils tournent aussi un magnéto de Noël qui sera diffusé au prime.",
+        "Le soir, le calendrier de l'Avent fait venir Amel Bent au château : les élèves lui font visiter les lieux et elle réalise un vieux rêve en appelant sa mère depuis le château.",
+        "La chanteuse lance un Cluedo : dans un message enregistré, Mosimann annonce qu'on lui a volé son trophée de la Star Academy ; après un jeu de piste, les élèves le retrouvent au théâtre avec un mot signé « Papy ».",
+        "La soirée se termine en discussion avec Amel Bent, puis en improvisation autour du piano."
+      ],
+      "eleves": [
+        "zoe",
+        "noemie",
+        "isabella",
+        "cameron",
+        "felix",
+        "melina"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-18-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Viral Mag",
+          "url": "https://viralmag.fr/zoe-fond-en-larmes-face-au-defi-danse-ultra-technique/"
+        },
+        {
+          "name": "Voici (via HeadTopics)",
+          "url": "https://fr.headtopics.com/news/star-academy-2026-zoe-stressee-jonathan-jenvrin-la-90864277"
+        }
+      ]
+    },
     {
       "id": "2026-12-17",
       "title": "Noémie, Zoé et Isabella forment le dernier top 3, les défis des profs dévoilés",
@@ -18,7 +55,8 @@
         "En répétition, Sofia pousse Noémie vers une interprétation rock, avec plus de dédain et de rugosité dans la voix ; quand la prof l'interroge sur sa coiffure, Noémie promet de « se décoiffer ».",
         "La quotidienne s'ouvre sur un atelier doublage mené par Marine, gagnante de la saison 2024, venue avec l'humoriste Louis Cattelat et la comédienne Barbara Tissier, autour du film d'animation « Angry Birds » qu'ils ont doublé.",
         "Annoncé pour samedi : Félix chantera avec Garou, Mélina avec Amel Bent, Leeloo avec James Blunt, Cameron avec Julien Clerc, Zoé et Noémie avec la troupe de « Roméo et Juliette » ; Maud présentera son autoportrait et un medley de Noël réunira Isabella, Maud, Leeloo et Noémie.",
-        "Le soir, Adèle Castillon et Eva, les deux « grandes sœurs » de la promo, passent la soirée au château : place à une soirée crêpes et détente."
+        "Le soir, Adèle Castillon et Eva, les deux « grandes sœurs » de la promo, passent la soirée au château : place à une soirée crêpes et détente.",
+        "Audience : 1,09 million de téléspectateurs pour cet épisode, soit 12,6 % de part de marché."
       ],
       "eleves": [
         "noemie",
@@ -38,10 +76,6 @@
           "url": "https://viralmag.fr/noemie-top-3-star-academy-defi-rock-qui-fait-trembler/"
         },
         {
-          "name": "Gossip-Addict",
-          "url": "https://www.gossip-addict.com/fr/article/general/star-academy-voici-le-top-3-de-la-semaine/6b242a6877c73a34130d3a0b"
-        },
-        {
           "name": "CGTV",
           "url": "https://www.cg-tv.com/articles/star-academy-nommes-et-top-3-ce-qui-attend-les-eleves-lors-du-prime-du-19-decembre"
         },
@@ -52,6 +86,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-marine-refait-son-train-au-chateau-et-lache-je-naurais-pas-du/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
