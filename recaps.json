@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-19T00:06:25+01:00",
+  "updated": "2026-12-19T19:59:56+01:00",
   "items": [
+    {
+      "id": "2026-12-19",
+      "title": "Jour du défi des profs : Félix et Mélina font leurs valises, le top 3 répète au 217",
+      "tag": null,
+      "points": [
+        "La quotidienne revient sur le vendredi, veille du prime : dès le matin, une partie des élèves part au studio 217 pour répéter les défis des profs sur le plateau.",
+        "Noémie répète son défi chant sur le plateau avec Sofia à ses côtés, et en ressort rassurée.",
+        "Restés au château, les deux nommés travaillent avec Lydia au théâtre : Félix répète « Seul », qu'il doit chanter avec Garou, et Mélina « Pourquoi tu restes ? », son duo avec Amel Bent.",
+        "Comme le veut la tradition, Félix et Mélina préparent leurs valises et écrivent leurs lettres d'adieu au cas où ils seraient éliminés.",
+        "Au 217, Leeloo, Noémie, Isabella et Zoé répètent la chanson challenge, un medley de Noël ; Cameron, victime du lutin farceur jusqu'en studio, détend l'atmosphère.",
+        "Leeloo fait la connaissance du groupe Adkin et répète avec lui leur duo ; Isabella répète son défi théâtre devant Papy.",
+        "Au château, le calendrier de l'Avent sonne et dévoile bonnets, écharpes et gants de Noël.",
+        "Le soir, certains vont se coucher tandis que d'autres continuent de répéter ; Isabella rejoint Mélina en salle de chant pour la soutenir.",
+        "Annoncé pour le prime de ce soir : Leeloo avec James Blunt (« You're Beautiful ») et Adkin (« Rococo »), Cameron avec Julien Clerc (« Ma préférence »), Zoé et Noémie avec la troupe de « Roméo et Juliette » (« Les Rois du monde »)."
+      ],
+      "eleves": [
+        "felix",
+        "melina",
+        "noemie",
+        "leeloo",
+        "isabella",
+        "zoe",
+        "cameron"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-19-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Femin Actu",
+          "url": "https://www.feminactu.com/2026/12/star-academy-du-19-decembre-2026/"
+        },
+        {
+          "name": "Actuanews",
+          "url": "https://actuanews.fr/2026/12/19/star-academy-qui-est-adkin-le-nouveau-groupe-francophone-inspire-de-la-k-pop-qui-va-chanter-avec-leeloo/"
+        }
+      ]
+    },
     {
       "id": "2026-12-18",
       "title": "Veille du défi des profs : Zoé tremble sur « It's Raining Men », Amel Bent mène l'enquête",
@@ -14,7 +53,8 @@
         "Le soir, le calendrier de l'Avent fait venir Amel Bent au château : les élèves lui font visiter les lieux et elle réalise un vieux rêve en appelant sa mère depuis le téléphone du château.",
         "Clin d'œil à son passé : la chanteuse, qui avait envoyé une cassette de candidature à la Star Academy il y a plus de vingt ans sans jamais recevoir de réponse, fait croire à sa mère qu'on l'a enfin rappelée et que la cassette a été retrouvée.",
         "La chanteuse lance un Cluedo : dans un message enregistré, Mosimann annonce qu'on lui a volé son trophée de la Star Academy ; après un jeu de piste, les élèves le retrouvent au théâtre avec un mot signé « Papy ».",
-        "La soirée se termine en discussion avec Amel Bent, puis en improvisation autour du piano."
+        "La soirée se termine en discussion avec Amel Bent, puis autour du piano, où elle chante « Pourquoi tu restes » avec les élèves.",
+        "Audience : 1,15 million de téléspectateurs devant la quotidienne, soit 12,6 % de part de marché (35,2 % chez les femmes responsables des achats de moins de 50 ans)."
       ],
       "eleves": [
         "zoe",
@@ -36,6 +76,14 @@
         {
           "name": "Voici (via HeadTopics)",
           "url": "https://fr.headtopics.com/news/star-academy-2026-zoe-stressee-jonathan-jenvrin-la-90864277"
+        },
+        {
+          "name": "Actuanews",
+          "url": "https://actuanews.fr/2026/12/19/star-academy-amel-bent-realise-un-reve-au-chateau-et-reserve-une-incroyable-surprise-aux-academiciens/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
