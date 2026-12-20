@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:59:34+01:00",
+  "updated": "2026-12-21T00:06:37+01:00",
   "items": [
     {
       "id": "2026-12-20",
@@ -15,6 +15,7 @@
         "Zoé, qui a décroché la dernière immunité de la saison, savoure : elle est assurée de passer Noël et le Nouvel An au château.",
         "Les élèves découvrent leur nouveau planning, avec des évaluations prévues mardi matin.",
         "Au débrief du prime avec Lydia, Leeloo fond en larmes : déçue de son duo avec Adkin, elle estime avoir raté la chorégraphie et s'être mis trop de pression.",
+        "Leeloo, qui confie s'être mis une pression de 8 sur 10 et avoir chanté en sentant qu'elle ne maîtrisait pas les pas, est rassurée par Lydia : paniquer l'a épuisée pour rien, et l'entraînement quotidien suffira à la faire progresser.",
         "Lydia félicite Noémie pour son défi chant sur Starmania et salue le duo bien ancré de Félix avec Garou.",
         "Cameron dit traverser un « creux » après son duo avec Julien Clerc ; Lydia y voit au contraire une phase où il consolide ses acquis, en progrès en technique vocale et en présence.",
         "Lydia trouve que l'ouverture du prime sur « All I Want for Christmas » manquait encore de fluidité dans les entrées.",
@@ -45,6 +46,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-zoe-decroche-la-derniere-immunite-face-a-isabella-et-noemie/"
+        },
+        {
+          "name": "Headtopics",
+          "url": "https://fr.headtopics.com/news/star-academy-2026-leeloo-en-larmes-apres-le-prime-lydia-90911315"
         }
       ]
     },
@@ -61,7 +66,8 @@
         "Leeloo fait la connaissance du groupe Adkin et répète avec lui leur duo ; Isabella répète son défi théâtre devant Papy.",
         "Au château, le calendrier de l'Avent sonne et dévoile bonnets, écharpes et gants de Noël.",
         "Le soir, certains vont se coucher tandis que d'autres continuent de répéter ; Isabella rejoint Mélina en salle de chant pour la soutenir.",
-        "Annoncé pour le prime de ce soir : Leeloo avec James Blunt (« You're Beautiful ») et Adkin (« Rococo »), Cameron avec Julien Clerc (« Ma préférence »), Zoé et Noémie avec la troupe de « Roméo et Juliette » (« Les Rois du monde »)."
+        "Annoncé pour le prime de ce soir : Leeloo avec James Blunt (« You're Beautiful ») et Adkin (« Rococo »), Cameron avec Julien Clerc (« Ma préférence »), Zoé et Noémie avec la troupe de « Roméo et Juliette » (« Les Rois du monde »).",
+        "Audience : 885 000 téléspectateurs pour cet épisode du samedi, soit 9,5 % de part de marché et 23,1 % auprès des femmes responsables des achats de moins de 50 ans."
       ],
       "eleves": [
         "felix",
@@ -84,6 +90,10 @@
         {
           "name": "Actuanews",
           "url": "https://actuanews.fr/2026/12/19/star-academy-qui-est-adkin-le-nouveau-groupe-francophone-inspire-de-la-k-pop-qui-va-chanter-avec-leeloo/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
