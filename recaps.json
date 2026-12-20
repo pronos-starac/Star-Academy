@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-19T19:59:56+01:00",
+  "updated": "2026-12-20T19:59:34+01:00",
   "items": [
+    {
+      "id": "2026-12-20",
+      "title": "Après le départ de Mélina, Isabella lit sa lettre d'adieu et Leeloo craque au débrief",
+      "tag": null,
+      "primeOut": [
+        "melina"
+      ],
+      "primeImmune": "zoe",
+      "points": [
+        "Retour au château en bus après le prime : l'élimination de Mélina, face à Félix sauvé par le public, laisse les académiciens tristes.",
+        "Après le dîner, Isabella, très proche de Mélina, va chercher sa lettre d'adieu et la lit à tous dans le salon, un moment chargé d'émotion ; elle confie n'avoir jamais vraiment imaginé le départ de son binôme.",
+        "Zoé, qui a décroché la dernière immunité de la saison, savoure : elle est assurée de passer Noël et le Nouvel An au château.",
+        "Les élèves découvrent leur nouveau planning, avec des évaluations prévues mardi matin.",
+        "Au débrief du prime avec Lydia, Leeloo fond en larmes : déçue de son duo avec Adkin, elle estime avoir raté la chorégraphie et s'être mis trop de pression.",
+        "Lydia félicite Noémie pour son défi chant sur Starmania et salue le duo bien ancré de Félix avec Garou.",
+        "Cameron dit traverser un « creux » après son duo avec Julien Clerc ; Lydia y voit au contraire une phase où il consolide ses acquis, en progrès en technique vocale et en présence.",
+        "Lydia trouve que l'ouverture du prime sur « All I Want for Christmas » manquait encore de fluidité dans les entrées.",
+        "La sonnerie du calendrier de l'Avent lance un Secret Santa : chacun tire au sort un camarade à qui offrir un cadeau de Noël."
+      ],
+      "eleves": [
+        "melina",
+        "isabella",
+        "zoe",
+        "leeloo",
+        "cameron",
+        "noemie",
+        "felix"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-20-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/star-academy-2026-isabella-bouleversee-par-le-depart-de-melina/"
+        },
+        {
+          "name": "Fémin Actu",
+          "url": "https://www.feminactu.com/2026/12/star-academy-melina-eliminee/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-zoe-decroche-la-derniere-immunite-face-a-isabella-et-noemie/"
+        }
+      ]
+    },
     {
       "id": "2026-12-19",
       "title": "Jour du défi des profs : Félix et Mélina font leurs valises, le top 3 répète au 217",
