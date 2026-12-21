@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-21T00:06:37+01:00",
+  "updated": "2026-12-21T20:00:09+01:00",
   "items": [
+    {
+      "id": "2026-12-21",
+      "title": "Évaluations sans profs mardi, nominations en direct samedi : Mosimann rebat les cartes",
+      "tag": null,
+      "points": [
+        "Mosimann annonce une semaine de Noël hors norme : mardi matin, les élèves passeront leurs évaluations sans les professeurs et se noteront eux-mêmes, sur une chanson rythmée chantée sur bande instrumentale avec des mouvements sur le pont musical.",
+        "Ces évaluations de mardi ne donneront lieu à aucune nomination : le premier du classement gagnera seulement un point bonus sur sa moyenne du prime de samedi.",
+        "Annoncé pour le prime du samedi 26 décembre : les six élèves non immunisés (Cameron, Félix, Isabella, Leeloo, Maud et Noémie) seront évalués en direct sur un solo et une épreuve au choix, danse ou théâtre ; les profs noteront en direct et les deux plus faibles moyennes seront nommées pendant le prime. Zoé, immunisée, en est dispensée.",
+        "Les élèves découvrent la liste des chansons imposées et se mettent aussitôt au travail.",
+        "Voyant Isabella très affectée par le départ de Mélina, Mosimann la prend à part : il lui dit que Mélina n'aimerait pas la voir ainsi et l'encourage à tenir bon ; elle promet de tout donner et ils finissent dans les bras l'un de l'autre. Elle appelle ensuite son frère, qui la remotive.",
+        "Suite du débrief du prime avec Lydia : Maud pleure en évoquant son autoportrait et l'émotion d'avoir retrouvé sa famille, et Lydia la félicite.",
+        "Félix, très déçu de son solo sur « Perfect », est réconforté par Lydia, qui salue malgré tout son niveau et prend un moment seule avec lui pendant la pause.",
+        "Lydia qualifie de « très beau moment » le duo de Leeloo avec James Blunt, malgré des soucis d'articulation ; sur la battle du top 3, elle félicite Noémie, à qui elle avait donné sa voix, et Zoé, tout en trouvant qu'Isabella semble toujours interpréter son propre single.",
+        "Jonathan propose deux cours de danse, talons ou hip-hop (ou les deux) : les filles tentent d'entraîner les garçons au cours de talons, sans convaincre Félix.",
+        "Le calendrier de l'Avent dévoile une roue de Noël que Maud et Cameron s'amusent à remplir, puis les élèves reçoivent des lettres de leurs proches."
+      ],
+      "eleves": [
+        "isabella",
+        "felix",
+        "maud",
+        "leeloo",
+        "noemie",
+        "zoe",
+        "cameron"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-21-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/programmes/2026/12/21/star-academy-mosimann-tente-de-consoler-isabella-apres-le-depart-de-melina-si-jamais-elle-te-voit-comme-ca-elle-ne-va-pas-kiffer-video-J4F667W76VEY7ES62VYMYVA6ME/"
+        },
+        {
+          "name": "Fémin Actu",
+          "url": "https://www.feminactu.com/2026/12/star-academy-semaine-de-noel/"
+        },
+        {
+          "name": "Actuanews",
+          "url": "https://actuanews.fr/2026/12/21/star-academy-2026-evaluations-semaine-11-26-decembre/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-evaluations-en-direct-et-deux-nommes-samedi-26-decembre/"
+        }
+      ]
+    },
     {
       "id": "2026-12-20",
       "title": "Après le départ de Mélina, Isabella lit sa lettre d'adieu et Leeloo craque au débrief",
@@ -14,12 +62,12 @@
         "Après le dîner, Isabella, très proche de Mélina, va chercher sa lettre d'adieu et la lit à tous dans le salon, un moment chargé d'émotion ; elle confie n'avoir jamais vraiment imaginé le départ de son binôme.",
         "Zoé, qui a décroché la dernière immunité de la saison, savoure : elle est assurée de passer Noël et le Nouvel An au château.",
         "Les élèves découvrent leur nouveau planning, avec des évaluations prévues mardi matin.",
-        "Au débrief du prime avec Lydia, Leeloo fond en larmes : déçue de son duo avec Adkin, elle estime avoir raté la chorégraphie et s'être mis trop de pression.",
-        "Leeloo, qui confie s'être mis une pression de 8 sur 10 et avoir chanté en sentant qu'elle ne maîtrisait pas les pas, est rassurée par Lydia : paniquer l'a épuisée pour rien, et l'entraînement quotidien suffira à la faire progresser.",
+        "Au débrief du prime avec Lydia, Leeloo fond en larmes : déçue de son duo avec Adkin, elle estime avoir raté la chorégraphie et confie s'être mis une pression de 8 sur 10 ; Lydia la rassure, paniquer l'a épuisée pour rien et l'entraînement quotidien suffira à la faire progresser.",
         "Lydia félicite Noémie pour son défi chant sur Starmania et salue le duo bien ancré de Félix avec Garou.",
         "Cameron dit traverser un « creux » après son duo avec Julien Clerc ; Lydia y voit au contraire une phase où il consolide ses acquis, en progrès en technique vocale et en présence.",
         "Lydia trouve que l'ouverture du prime sur « All I Want for Christmas » manquait encore de fluidité dans les entrées.",
-        "La sonnerie du calendrier de l'Avent lance un Secret Santa : chacun tire au sort un camarade à qui offrir un cadeau de Noël."
+        "La sonnerie du calendrier de l'Avent lance un Secret Santa : chacun tire au sort un camarade à qui offrir un cadeau de Noël.",
+        "Audience : 965 000 téléspectateurs pour cette quotidienne du dimanche (10,6 % de part d'audience, 21 % chez les femmes responsables des achats de moins de 50 ans)."
       ],
       "eleves": [
         "melina",
@@ -50,6 +98,10 @@
         {
           "name": "Headtopics",
           "url": "https://fr.headtopics.com/news/star-academy-2026-leeloo-en-larmes-apres-le-prime-lydia-90911315"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
