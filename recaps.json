@@ -1,21 +1,64 @@
 {
-  "updated": "2026-12-21T20:00:09+01:00",
+  "updated": "2026-12-22T19:59:40+01:00",
   "items": [
+    {
+      "id": "2026-12-22",
+      "title": "Conseils de classe, fondue avec les profs et Mosimann aux platines : Zoé fêtée à minuit",
+      "tag": null,
+      "points": [
+        "Avant les évaluations de mardi, les sept élèves passent en conseil de classe : Leeloo ouvre la série et revoit avec les profs sa toute première évaluation, l'occasion de mesurer le chemin parcouru.",
+        "Sofia souligne les progrès de Cameron et le rassure, lui qui craignait de stagner.",
+        "Isabella est saluée pour sa forte progression et Noémie félicitée pour son évolution ; avec Maud, Sofia insiste pour qu'elle exploite enfin tout son potentiel.",
+        "Félix, lui, reste pointé pour des soucis de justesse persistants : Sofia promet de le prendre très vite en cours particulier. Zoé clôt la série des conseils.",
+        "Une lettre du calendrier de l'Avent annonce que les professeurs viennent dîner au château le soir même : tout le monde partage une fondue, puis Mosimann joue les DJ dans son bureau pour faire danser la troupe.",
+        "Plus tôt, Jonathan donne un cours de hip-hop, suivi d'une séance de danse en talons pour les volontaires.",
+        "Les élèves répètent les chansons rythmées de leurs évaluations du mardi matin, qu'ils passeront sans les profs et noteront eux-mêmes.",
+        "Au cours de théâtre, Papy distribue un nez de clown à chaque élève pour une séance consacrée au clown.",
+        "À minuit, le château fête l'anniversaire de Zoé : tout le monde chante pour elle, accompagné au piano par Maud."
+      ],
+      "eleves": [
+        "felix",
+        "leeloo",
+        "cameron",
+        "zoe",
+        "isabella",
+        "noemie",
+        "maud"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-22-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-profs-ont-dine-au-chateau-comment-regarder-la-sequence-sur-tf1-plus/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-le-clown-entre-au-cours-de-theatre-la-sequence-est-sur-tf1-plus/"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/star-academy-2026-eleves-partagent-le-point-bonus-aux-evaluations/"
+        }
+      ]
+    },
     {
       "id": "2026-12-21",
       "title": "Évaluations sans profs mardi, nominations en direct samedi : Mosimann rebat les cartes",
       "tag": null,
       "points": [
         "Mosimann annonce une semaine de Noël hors norme : mardi matin, les élèves passeront leurs évaluations sans les professeurs et se noteront eux-mêmes, sur une chanson rythmée chantée sur bande instrumentale avec des mouvements sur le pont musical.",
-        "Ces évaluations de mardi ne donneront lieu à aucune nomination : le premier du classement gagnera seulement un point bonus sur sa moyenne du prime de samedi.",
+        "Ces évaluations de mardi ne donneront lieu à aucune nomination : le premier du classement gagnera seulement un point bonus sur sa moyenne du prime de samedi ; les élèves découvrent ensuite la liste des chansons imposées et se mettent aussitôt au travail.",
         "Annoncé pour le prime du samedi 26 décembre : les six élèves non immunisés (Cameron, Félix, Isabella, Leeloo, Maud et Noémie) seront évalués en direct sur un solo et une épreuve au choix, danse ou théâtre ; les profs noteront en direct et les deux plus faibles moyennes seront nommées pendant le prime. Zoé, immunisée, en est dispensée.",
-        "Les élèves découvrent la liste des chansons imposées et se mettent aussitôt au travail.",
         "Voyant Isabella très affectée par le départ de Mélina, Mosimann la prend à part : il lui dit que Mélina n'aimerait pas la voir ainsi et l'encourage à tenir bon ; elle promet de tout donner et ils finissent dans les bras l'un de l'autre. Elle appelle ensuite son frère, qui la remotive.",
         "Suite du débrief du prime avec Lydia : Maud pleure en évoquant son autoportrait et l'émotion d'avoir retrouvé sa famille, et Lydia la félicite.",
         "Félix, très déçu de son solo sur « Perfect », est réconforté par Lydia, qui salue malgré tout son niveau et prend un moment seule avec lui pendant la pause.",
         "Lydia qualifie de « très beau moment » le duo de Leeloo avec James Blunt, malgré des soucis d'articulation ; sur la battle du top 3, elle félicite Noémie, à qui elle avait donné sa voix, et Zoé, tout en trouvant qu'Isabella semble toujours interpréter son propre single.",
         "Jonathan propose deux cours de danse, talons ou hip-hop (ou les deux) : les filles tentent d'entraîner les garçons au cours de talons, sans convaincre Félix.",
-        "Le calendrier de l'Avent dévoile une roue de Noël que Maud et Cameron s'amusent à remplir, puis les élèves reçoivent des lettres de leurs proches."
+        "Le calendrier de l'Avent dévoile une roue de Noël que Maud et Cameron s'amusent à remplir, puis les élèves reçoivent des lettres de leurs proches.",
+        "Audience : 1,33 million de téléspectateurs (14,1 % de part d'audience) pour cette quotidienne, en hausse de 0,6 point sur une semaine."
       ],
       "eleves": [
         "isabella",
@@ -46,6 +89,10 @@
         {
           "name": "Stéphane Larue",
           "url": "https://stephanelarue.com/star-academy-evaluations-en-direct-et-deux-nommes-samedi-26-decembre/"
+        },
+        {
+          "name": "Yahoo Actualités",
+          "url": "https://fr.news.yahoo.com/audiences-pr%C3%A9-access-nouvelles-r%C3%A8gles-081700467.html"
         }
       ]
     },
