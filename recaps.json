@@ -1,6 +1,59 @@
 {
-  "updated": "2026-12-23T00:06:29+01:00",
+  "updated": "2026-12-23T20:00:05+01:00",
   "items": [
+    {
+      "id": "2026-12-23",
+      "title": "Évaluations sans profs : les élèves refusent de se départager, Zoé retrouve son chien",
+      "tag": null,
+      "points": [
+        "Mardi matin, surprise en salle d'évaluation : les professeurs sont absents et Noémie, arrivée la première, trouve sur leur table une lettre qui confie aux élèves le soin de se noter et de désigner le gagnant du point bonus pour le prime de samedi ; Zoé, immunisée, est dispensée.",
+        "Les réactions divergent : Cameron s'en amuse, tandis que Noémie trouve « vraiment horrible » de juger ses camarades, tous logés à la même enseigne selon elle.",
+        "Isabella propose de partager le point entre tous, une idée aussitôt soutenue par Maud : la promotion décide de le diviser en sept plutôt que de désigner un vainqueur.",
+        "Les élèves passent quand même à tour de rôle, installés dans les fauteuils des profs, dans une ambiance de fête plutôt que d'examen ; Leeloo oublie ses paroles pendant son passage.",
+        "Verdict de Mosimann en fin d'épisode, selon Stars Actu : les élèves se sont tous mis 19, il n'y a donc pas de point bonus et les six non-immunisés aborderont le prime à égalité, tous en danger.",
+        "Le calendrier de l'Avent livre une clé USB contenant des messages vidéo des neuf élèves éliminés, qui encouragent leurs camarades ; Mélina, qui affirme être « encore au château », laisse la troupe perplexe.",
+        "Zoé prolonge son anniversaire : sa meilleure amie lui rend visite avec son chien, et elle découvre des messages vidéo de proches, dont un de Michaël Youn.",
+        "Cours de sport original avec Ladji, qui a invité deux spécialistes pour une séance en chaussures à rebond, à laquelle Fanny et Philippine participent aussi.",
+        "Leeloo travaille son autoportrait avec Fanny et tous répètent pour le prime.",
+        "Annoncé pour le prime du samedi 26 décembre : Cameron, Félix, Isabella, Leeloo, Maud et Noémie seront évalués en direct par les profs sur un solo et une épreuve de danse ou de théâtre ; les deux plus faibles moyennes seront nommées et le public sauvera l'un d'eux."
+      ],
+      "eleves": [
+        "noemie",
+        "isabella",
+        "maud",
+        "cameron",
+        "leeloo",
+        "zoe",
+        "melina",
+        "felix"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-23-decembre-2026-nominations-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000238371.html"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/medias/2026/12/23/star-academy-comment-les-eleves-tentent-de-contourner-les-regles-imposees-par-mosimann-pour-les-evaluations-GGOC3RBPQFCXJDS4QCJ6JFBFJI/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-eleves-refusent-de-se-departager-et-divisent-le-point-bonus/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-neuf-elimines-ecrivent-en-video-melina-intrigue-le-chateau"
+        },
+        {
+          "name": "Portail Free",
+          "url": "https://portail.free.fr/divertissement/musique/star-academy-mosimann-devoile-le-nouveau-systeme-devaluation-les-eleves-modifient-les-regles/"
+        }
+      ]
+    },
     {
       "id": "2026-12-22",
       "title": "Conseils de classe, fondue avec les profs et Mosimann aux platines : Zoé fêtée à minuit",
@@ -14,7 +67,8 @@
         "Plus tôt, Jonathan donne un cours de hip-hop, suivi d'une séance de danse en talons pour les volontaires.",
         "Les élèves répètent les chansons rythmées de leurs évaluations du mardi matin, qu'ils passeront sans les profs et noteront eux-mêmes.",
         "Au cours de théâtre, Papy distribue un nez de clown à chaque élève pour une séance consacrée au clown.",
-        "À minuit, le château fête l'anniversaire de Zoé : tout le monde chante pour elle, accompagné au piano par Maud."
+        "À minuit, le château fête l'anniversaire de Zoé : tout le monde chante pour elle, accompagné au piano par Maud.",
+        "Audience : 1,09 million de téléspectateurs (12,2 % de part d'audience) pour cette quotidienne, en net recul de 1,9 point sur la veille."
       ],
       "eleves": [
         "felix",
@@ -45,6 +99,10 @@
         {
           "name": "Femme Actuelle (via HeadTopics)",
           "url": "https://fr.headtopics.com/news/conseil-de-classe-a-la-star-academy-2026-sofia-morgavi-90968077"
+        },
+        {
+          "name": "Yahoo Actualités (Puremédias)",
+          "url": "https://fr.news.yahoo.com/audiences-pr%C3%A9-access-record-cuisine-081900536.html"
         }
       ]
     },
