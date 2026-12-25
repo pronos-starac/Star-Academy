@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-25T00:06:38+01:00",
+  "updated": "2026-12-25T20:00:17+01:00",
   "items": [
+    {
+      "id": "2026-12-25",
+      "title": "Réveillon surprise au château : les familles débarquent en cachette, Noémie en larmes",
+      "tag": null,
+      "points": [
+        "Pendant que les élèves répètent au studio 217 leur évaluation en direct du prime, leurs proches arrivent en secret au château pour le réveillon et s'y cachent.",
+        "À leur retour, la sonnerie du calendrier de l'Avent retentit et d'étranges traces de pas au sol mettent les élèves sur la piste de la surprise.",
+        "Noémie est la première à fondre en larmes en retrouvant sa mère et sa sœur ; Maud retrouve sa mère et l'un de ses frères, Isabella son père et son frère.",
+        "Leeloo retrouve ses parents, dont son père, l'humoriste belge François Pirette ; Cameron passe la soirée avec sa mère et son meilleur ami, Félix avec sa mère (et sa petite amie, selon Stars Actu).",
+        "Les élèves font visiter le château à leurs invités, avec une pause selfies dans le bureau de Mosimann.",
+        "Tout le monde partage ensuite le dîner de réveillon, puis se réunit autour du piano pour chanter « All I Want for Christmas ».",
+        "Les proches repartent dans la nuit et les académiciens vont se coucher des étoiles plein les yeux.",
+        "Annoncé pour le prime du samedi 26 décembre : Cameron, Félix, Isabella, Leeloo, Maud et Noémie seront évalués en direct, sans point bonus, les deux plus faibles moyennes étant nommées ; Zoé, immunisée, est à l'abri."
+      ],
+      "eleves": [
+        "noemie",
+        "maud",
+        "isabella",
+        "leeloo",
+        "cameron",
+        "felix"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-25-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-familles-surprennent-les-eleves-au-chateau-pour-noel/"
+        },
+        {
+          "name": "Nouvelles du Monde",
+          "url": "https://www.nouvelles-du-monde.com/francois-pirette-surprend-leeloo-star-academy-reveillon-special/"
+        }
+      ]
+    },
     {
       "id": "2026-12-24",
       "title": "Une chorale gospel au château, Félix en cours particulier : les six en danger préparent le direct",
@@ -13,7 +50,8 @@
         "Lydia donne un cours d'expression scénique.",
         "La sonnerie du calendrier de l'Avent fait venir une chorale de gospel, qui chante pour les élèves au château.",
         "À l'approche de Noël, les élèves se demandent si leurs proches viendront les voir au château.",
-        "Annoncé pour le prime du samedi 26 décembre : solos de Noémie (Céline Dion), Maud (Mecano), Leeloo (Rosalía), Isabella (Zaho de Sagazan), Félix (Christophe Maé) et Cameron (Robbie Williams), puis une épreuve de danse ou de théâtre ; les deux plus faibles moyennes seront nommées et le public sauvera l'un d'eux. Zoé, immunisée, n'est pas évaluée mais aura droit à une carte blanche autour de Simon & Garfunkel."
+        "Annoncé pour le prime du samedi 26 décembre : solos de Noémie (Céline Dion), Maud (Mecano), Leeloo (Rosalía), Isabella (Zaho de Sagazan), Félix (Christophe Maé) et Cameron (Robbie Williams), puis une épreuve de danse ou de théâtre ; les deux plus faibles moyennes seront nommées et le public sauvera l'un d'eux. Zoé, immunisée, n'est pas évaluée mais aura droit à une carte blanche autour de Simon & Garfunkel.",
+        "Audience : la quotidienne a réuni 1,16 million de téléspectateurs sur TF1 (13,4 % de part d'audience)."
       ],
       "eleves": [
         "felix",
@@ -33,6 +71,10 @@
         {
           "name": "ActuaNews",
           "url": "https://actuanews.fr/2026/12/24/star-academy-2026-six-eleves-en-danger-apres-un-incroyable-19-20-collectif-qui-merite-de-rester/"
+        },
+        {
+          "name": "Puremédias",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-slam-avec-theo-curin-au-plus-haut-record-en-pda-pour-tout-le-monde-a-son-mot-a-dire-et-noubliez-pas-les-paroles/658535"
         }
       ]
     },
