@@ -1,6 +1,53 @@
 {
-  "updated": "2026-12-26T00:06:25+01:00",
+  "updated": "2026-12-26T19:59:53+01:00",
   "items": [
+    {
+      "id": "2026-12-26",
+      "title": "Noël au château : Vianney offre une guitare à chaque élève, Secret Santa avant le direct",
+      "tag": null,
+      "points": [
+        "Matin de Noël au château : les sept élèves découvrent leurs cadeaux sous le sapin, chacun recevant un présent envoyé par sa famille.",
+        "Surprise du parrain Vianney : chaque académicien reçoit une guitare électro-acoustique, le même modèle coloré que la sienne, accompagnée d'une lettre personnalisée ; Cameron n'en revient pas et une élève promet d'apprendre à en jouer pendant la tournée.",
+        "Isabella s'empare aussitôt de son instrument pour chanter « D'or et d'étain », un titre de Vianney.",
+        "Cameron reçoit aussi un costume de lutin, qu'il enfile sans attendre.",
+        "Après le déjeuner de Noël, certains se reposent pendant que d'autres préparent les évaluations en direct : Leeloo répète sa danse, Félix et Isabella leur chanson, Noémie sa scène de théâtre, et Cameron apprend sa chorégraphie avec l'aide de Zoé.",
+        "Place au Secret Santa : Maud reçoit des fleurs de Cameron, Leeloo un déguisement de cornichon de Félix, Zoé un micro de karaoké de Maud, Félix un t-shirt à l'effigie de Kylian offert par Leeloo, Isabella un bonnet de bain de Noémie, Noémie une peluche koala d'Isabella et Cameron une flûte de Noël de Zoé.",
+        "Un courrier accorde aux élèves deux minutes de plus que leur minute habituelle pour appeler leurs proches.",
+        "En fin de journée, chacun boucle sa valise et rédige sa lettre en cas d'élimination, déposée dans les boîtes aux lettres.",
+        "Annoncé pour le prime du soir : Cameron, Félix, Isabella, Leeloo, Maud et Noémie évalués en direct sur un solo puis la danse ou le théâtre, les deux plus faibles moyennes étant nommées ; Zoé, immunisée, aura une carte blanche sur « Bridge Over Troubled Water »."
+      ],
+      "eleves": [
+        "cameron",
+        "isabella",
+        "leeloo",
+        "felix",
+        "noemie",
+        "zoe",
+        "maud"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-26-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/medias/2026/12/26/le-beau-cadeau-de-vianney-aux-eleves-de-la-star-academy-cest-une-folie-video-D676RYHYHBAOPCJ45AUSAHAIG4/"
+        },
+        {
+          "name": "Radio Actu",
+          "url": "https://www.radioactu.com/star-academy-le-cadeau-inestimable-de-vianney-a-chaque-eleve/"
+        },
+        {
+          "name": "M Radio",
+          "url": "https://mradio.fr/news/musique/58247/star-academy-noel-vianney-offre-guitare-chacun-eleves"
+        },
+        {
+          "name": "Femin Actu",
+          "url": "https://www.feminactu.com/2026/12/star-academy-du-26-decembre/"
+        }
+      ]
+    },
     {
       "id": "2026-12-25",
       "title": "Réveillon surprise au château : les familles débarquent en cachette, Noémie en larmes",
