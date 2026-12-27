@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-27T00:06:36+01:00",
+  "updated": "2026-12-27T19:59:54+01:00",
   "items": [
+    {
+      "id": "2026-12-27",
+      "title": "Après le départ de Maud, Kamel Ouali au débrief et un prime sans élimination annoncé",
+      "tag": "nominations",
+      "noElim": true,
+      "primeOut": [
+        "maud"
+      ],
+      "points": [
+        "Retour au château un peu morose dans le bus au lendemain du prime : Maud a été éliminée face à Cameron, sauvé par le public.",
+        "Les élèves découvrent leur nouveau planning : des évaluations auront lieu mardi matin, mais le prochain prime ne comportera aucune élimination.",
+        "Les six académiciens restants apprennent qu'ils passeront le Nouvel An au château et y resteront encore deux semaines.",
+        "Ils se réjouissent aussi qu'un élève déjà éliminé puisse être repêché pour la tournée ; annoncé pour le prime du samedi 2 janvier (25 ans de l'émission) : le public choisira, parmi les huit anciens éliminés, celui qui rejoindra la tournée 2027, sans retour dans la compétition.",
+        "Débrief du dimanche avec Lydia, exceptionnellement accompagnée de Kamel Ouali, ancien prof de danse de l'émission : sur l'hymne, Lydia salue les progrès, mais Kamel le trouve trop sérieux, manquant de légèreté, et ne lui accorde que 6/10.",
+        "Cameron se dit mitigé : bien préparé en répétition, il a été rattrapé par le stress face au public. Kamel apprécie ses premières secondes mais le perd dès le refrain et le trouve raide ; Lydia parle de « sabotage » et lui demande de vivre chaque seconde, avant de rejouer la scène à sa place à la demande de Kamel. Cameron est au bord des larmes.",
+        "Zoé se montre déçue de sa carte blanche à cause de notes manquées ; Kamel aime la direction artistique mais la trouve plus détendue au début qu'à la fin.",
+        "Isabella est saluée pour une interprétation connectée du début à la fin, et Leeloo félicitée pour sa prestation lyrique, un registre qu'elle n'avait jamais abordé.",
+        "Après le dîner, les élèves vont chercher la lettre d'adieux de Maud et la lisent tous ensemble, un moment chargé d'émotion."
+      ],
+      "eleves": [
+        "maud",
+        "cameron",
+        "zoe",
+        "isabella",
+        "leeloo"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-27-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/star-academy-2026-cameron-sabotage-selon-lydia-bouchard/"
+        },
+        {
+          "name": "Femin Actu",
+          "url": "https://www.feminactu.com/2026/12/star-academy-du-26-decembre-2026/"
+        },
+        {
+          "name": "Toutelatélé (Ouest-France)",
+          "url": "https://toutelatele.ouest-france.fr/audiences-tv-prime-samedi-26-decembre-2026-cameron-sauve-maud-eliminee-de-star-academy-dany-boon-devance-tf1-avec-la-ch-tite-soiree-192455"
+        }
+      ]
+    },
     {
       "id": "2026-12-26",
       "title": "Noël au château : Vianney offre une guitare à chaque élève, Secret Santa avant le direct",
