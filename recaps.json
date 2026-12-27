@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:59:54+01:00",
+  "updated": "2026-12-28T00:06:27+01:00",
   "items": [
     {
       "id": "2026-12-27",
@@ -59,7 +59,8 @@
         "Place au Secret Santa : Maud reçoit des fleurs de Cameron, Leeloo un déguisement de cornichon de Félix, Zoé un micro de karaoké de Maud, Félix un t-shirt à l'effigie de Kylian offert par Leeloo, Isabella un bonnet de bain de Noémie, Noémie une peluche koala d'Isabella et Cameron une flûte de Noël de Zoé.",
         "Un courrier accorde aux élèves deux minutes de plus que leur minute habituelle pour appeler leurs proches.",
         "En fin de journée, chacun boucle sa valise et rédige sa lettre en cas d'élimination, déposée dans les boîtes aux lettres.",
-        "Annoncé pour le prime du soir : Cameron, Félix, Isabella, Leeloo, Maud et Noémie évalués en direct sur un solo puis la danse ou le théâtre, les deux plus faibles moyennes étant nommées ; Zoé, immunisée, aura une carte blanche sur « Bridge Over Troubled Water »."
+        "Annoncé pour le prime du soir : Cameron, Félix, Isabella, Leeloo, Maud et Noémie évalués en direct sur un solo puis la danse ou le théâtre, les deux plus faibles moyennes étant nommées ; Zoé, immunisée, aura une carte blanche sur « Bridge Over Troubled Water ».",
+        "Audience : la quotidienne, diffusée de 17h15 à 18h, a réuni 1,04 million de téléspectateurs sur TF1 (12,4 % de part d'audience, 20,3 % chez les femmes responsables des achats de moins de 50 ans)."
       ],
       "eleves": [
         "cameron",
@@ -90,6 +91,10 @@
         {
           "name": "Femin Actu",
           "url": "https://www.feminactu.com/2026/12/star-academy-du-26-decembre/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
