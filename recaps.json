@@ -1,19 +1,20 @@
 {
-  "updated": "2026-12-28T19:59:59+01:00",
+  "updated": "2026-12-29T00:06:15+01:00",
   "items": [
     {
       "id": "2026-12-28",
       "title": "Fin du débrief avec Kamel Ouali : Leeloo en larmes, Félix la console, les équipes des 25 ans dévoilées",
       "tag": null,
       "points": [
-        "Suite du débrief du prime avec Lydia et Kamel Ouali : en danse, Cameron est félicité pour sa prise de risque et ses progrès, Isabella aussi est saluée, tandis que Leeloo, plus faible note des danseurs (autour de 14) sur « Animal » de Katseye, est invitée par Kamel à davantage s'affirmer.",
+        "Suite du débrief du prime avec Lydia et Kamel Ouali : en danse, Cameron est félicité pour sa prise de risque et ses progrès, Isabella aussi est saluée (Kamel envisage même de la faire danser en talons), tandis que Leeloo, plus faible note des danseurs (autour de 14) sur « Animal » de Katseye, est invitée par Kamel à davantage s'affirmer.",
         "Son autoportrait, une chanson qu'elle a composée, est mieux accueilli : les juges saluent l'écriture, avec un conseil pour mieux articuler.",
         "Noémie et Félix sont félicités en chant, Kamel louant l'intensité de l'interprétation de Félix ; en théâtre, le duo est salué pour un exercice difficile mais trouvé trop rapide.",
         "Sur son solo de nommé, Cameron se dit déçu de lui-même ; Kamel l'encourage à travailler ses faiblesses, et sa mère lui demande ensuite d'arrêter de se saboter et de se faire confiance.",
         "Après le débrief, Leeloo craque sur le perron du château : elle dit avoir énormément donné cette semaine, espérait des retours plus positifs et n'a « plus envie de danser » ; Félix la prend dans ses bras et la rassure.",
         "Lydia distribue des photos d'enfance des élèves pour un jeu du « qui est qui », puis un professeur de yoga, ancien artiste de la comédie musicale Le Roi Lion, donne un cours.",
         "Un courrier de Mosimann répartit les six élèves en deux équipes pour la semaine anniversaire : Team Étoile (Zoé, Noémie, Félix) et Team Starman (Isabella, Cameron, Leeloo).",
-        "Annoncé pour la suite : chaque équipe est complétée par trois anciens élèves (dont Charles Doré, Axel, Enola, Mélissa, Anne-Laure et Alice) pour des évaluations en duos chant, théâtre et danse mardi, avant le prime des 25 ans du samedi 2 janvier, sans élimination."
+        "Annoncé pour la suite : chaque équipe est complétée par trois anciens élèves (Charles Doré, Axel et Alice chez Étoile ; Anne-Laure, Enola et Mélissa chez Starman) pour des évaluations en duos chant, théâtre et danse mardi, devant un jury renforcé par d'anciens profs (Kamel Ouali, Oscar Sisto, Marlène Schaff) ; chaque épreuve rapporte un point à l'équipe la plus convaincante, avant le prime des 25 ans du samedi 2 janvier, sans élimination.",
+        "Le vote du public pour repêcher un ancien élève dans la tournée 2027 ouvre ce lundi : huit éliminés sont en lice (Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss et Kylian), résultat attendu lors du prime du 2 janvier."
       ],
       "eleves": [
         "leeloo",
@@ -43,6 +44,10 @@
         {
           "name": "Actuanews",
           "url": "https://actuanews.fr/2026/12/28/star-academy-2026-team-etoile-starman-evaluations-semaine-12/"
+        },
+        {
+          "name": "Stéphane Larue (Cameron)",
+          "url": "https://stephanelarue.com/star-academy-cameron-appelle-sa-mere-qui-l-invite-a-ne-plus-se-saboter/"
         }
       ]
     },
