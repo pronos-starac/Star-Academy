@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-28T00:06:27+01:00",
+  "updated": "2026-12-28T19:59:59+01:00",
   "items": [
+    {
+      "id": "2026-12-28",
+      "title": "Fin du débrief avec Kamel Ouali : Leeloo en larmes, Félix la console, les équipes des 25 ans dévoilées",
+      "tag": null,
+      "points": [
+        "Suite du débrief du prime avec Lydia et Kamel Ouali : en danse, Cameron est félicité pour sa prise de risque et ses progrès, Isabella aussi est saluée, tandis que Leeloo, plus faible note des danseurs (autour de 14) sur « Animal » de Katseye, est invitée par Kamel à davantage s'affirmer.",
+        "Son autoportrait, une chanson qu'elle a composée, est mieux accueilli : les juges saluent l'écriture, avec un conseil pour mieux articuler.",
+        "Noémie et Félix sont félicités en chant, Kamel louant l'intensité de l'interprétation de Félix ; en théâtre, le duo est salué pour un exercice difficile mais trouvé trop rapide.",
+        "Sur son solo de nommé, Cameron se dit déçu de lui-même ; Kamel l'encourage à travailler ses faiblesses, et sa mère lui demande ensuite d'arrêter de se saboter et de se faire confiance.",
+        "Après le débrief, Leeloo craque sur le perron du château : elle dit avoir énormément donné cette semaine, espérait des retours plus positifs et n'a « plus envie de danser » ; Félix la prend dans ses bras et la rassure.",
+        "Lydia distribue des photos d'enfance des élèves pour un jeu du « qui est qui », puis un professeur de yoga, ancien artiste de la comédie musicale Le Roi Lion, donne un cours.",
+        "Un courrier de Mosimann répartit les six élèves en deux équipes pour la semaine anniversaire : Team Étoile (Zoé, Noémie, Félix) et Team Starman (Isabella, Cameron, Leeloo).",
+        "Annoncé pour la suite : chaque équipe est complétée par trois anciens élèves (dont Charles Doré, Axel, Enola, Mélissa, Anne-Laure et Alice) pour des évaluations en duos chant, théâtre et danse mardi, avant le prime des 25 ans du samedi 2 janvier, sans élimination."
+      ],
+      "eleves": [
+        "leeloo",
+        "felix",
+        "cameron",
+        "isabella",
+        "noemie",
+        "zoe"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-28-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/medias/2026/12/28/star-academy-je-mattendais-a-plus-de-positif-leeloo-en-larmes-suite-aux-commentaires-des-professeurs-elle-se-confie-a-felix-video-YKT3KQ4MX5AF5J3YTGFCSSZFCY/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-leeloo-craque-apres-son-145-en-danse-felix-la-console/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000239006.html"
+        },
+        {
+          "name": "Actuanews",
+          "url": "https://actuanews.fr/2026/12/28/star-academy-2026-team-etoile-starman-evaluations-semaine-12/"
+        }
+      ]
+    },
     {
       "id": "2026-12-27",
       "title": "Après le départ de Maud, Kamel Ouali au débrief et un prime sans élimination annoncé",
@@ -18,7 +63,8 @@
         "Cameron se dit mitigé : bien préparé en répétition, il a été rattrapé par le stress face au public. Kamel apprécie ses premières secondes mais le perd dès le refrain et le trouve raide ; Lydia parle de « sabotage » et lui demande de vivre chaque seconde, avant de rejouer la scène à sa place à la demande de Kamel. Cameron est au bord des larmes.",
         "Zoé se montre déçue de sa carte blanche à cause de notes manquées ; Kamel aime la direction artistique mais la trouve plus détendue au début qu'à la fin.",
         "Isabella est saluée pour une interprétation connectée du début à la fin, et Leeloo félicitée pour sa prestation lyrique, un registre qu'elle n'avait jamais abordé.",
-        "Après le dîner, les élèves vont chercher la lettre d'adieux de Maud et la lisent tous ensemble, un moment chargé d'émotion."
+        "Après le dîner, les élèves vont chercher la lettre d'adieux de Maud et la lisent tous ensemble, un moment chargé d'émotion.",
+        "Audience : 851 000 téléspectateurs (9,6 % de part d'audience) devant cette quotidienne du dimanche, selon Wikipédia."
       ],
       "eleves": [
         "maud",
@@ -43,6 +89,10 @@
         {
           "name": "Toutelatélé (Ouest-France)",
           "url": "https://toutelatele.ouest-france.fr/audiences-tv-prime-samedi-26-decembre-2026-cameron-sauve-maud-eliminee-de-star-academy-dany-boon-devance-tf1-avec-la-ch-tite-soiree-192455"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
