@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-29T00:06:15+01:00",
+  "updated": "2026-12-29T20:05:00+01:00",
   "items": [
+    {
+      "id": "2026-12-29",
+      "title": "Évaluations des 25 ans en duos avec les anciens : Noémie et Charles Doré font pleurer Kamel Ouali",
+      "tag": null,
+      "points": [
+        "Évaluations spéciales pour les 25 ans de l'émission, sans nomination ni élimination : chaque élève passe en duo avec un ancien, Team Étoile (Zoé, Noémie, Félix avec Alice Raucoules, Axel Marbeuf et Charles Doré) contre Team Starman (Isabella, Cameron, Leeloo avec Anne-Laure Sibon, Enola et Mélissa), devant un jury où Kamel Ouali, Oscar Sisto et Marlène Schaff rejoignent les profs ; Mosimann est absent.",
+        "Moment fort en chant, sur « Tant qu'on rêve encore » du Roi Soleil : le duo Noémie – Charles Doré bouleverse le jury, Marlène Schaff dit avoir eu la chair de poule et se lève pour les serrer dans ses bras, tandis que Kamel Ouali ne retient pas ses larmes.",
+        "Pour la Team Starman, Cameron et Anne-Laure Sibon (saison 2) revisitent le même titre en s'accompagnant chacun à la guitare, une version qui semble émouvoir Kamel et qui est saluée par de nombreux internautes.",
+        "En danse, Isabella et Enola ouvrent l'épreuve : Jonathan et Kamel Ouali sont conquis et le chorégraphe les applaudit, même si Enola reconnaît auprès d'Isabella quelques erreurs.",
+        "Zoé enchaîne avec Axel Marbeuf pour la Team Étoile, l'ancien élève y voyant une revanche personnelle.",
+        "Le théâtre ouvre la matinée : Félix joue avec Alice Raucoules (saison 8), puis Leeloo avec Mélissa (promotion 2025).",
+        "Aucun score officiel n'est encore donné : les notes servent seulement à départager les deux équipes, et beaucoup d'observateurs voient la Team Étoile globalement au-dessus.",
+        "Annoncé pour le prime des 25 ans du samedi 2 janvier, sans élimination : le titre de meilleure équipe y sera remis, et le public révélera l'ancien élève de la saison repêché pour la tournée 2027."
+      ],
+      "eleves": [
+        "noemie",
+        "cameron",
+        "isabella",
+        "zoe",
+        "felix",
+        "leeloo"
+      ],
+      "sources": [
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-noemie-et-charles-dore-donnent-la-chair-de-poule-a-marlene-schaff/"
+        },
+        {
+          "name": "Serieously (Ouest-France)",
+          "url": "https://serieously.ouest-france.fr/star-academy-2026-la-team-starman-ou-la-team-etoile-qui-a-le-mieux-reussi-les-evaluations-du-29-decembre-le-recap/"
+        },
+        {
+          "name": "AlloCiné",
+          "url": "https://www.allocine.fr/tvactu/articles/article-1000239171.html"
+        },
+        {
+          "name": "M Radio",
+          "url": "https://mradio.fr/news/musique/58258/star-academy-six-anciens-eleves-retour-chateau-duel-special-25-ans"
+        }
+      ]
+    },
     {
       "id": "2026-12-28",
       "title": "Fin du débrief avec Kamel Ouali : Leeloo en larmes, Félix la console, les équipes des 25 ans dévoilées",
