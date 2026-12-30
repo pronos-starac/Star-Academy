@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-30T00:07:22+01:00",
+  "updated": "2026-12-30T20:00:13+01:00",
   "items": [
+    {
+      "id": "2026-12-30",
+      "title": "Évaluations des 25 ans : Noémie et Charles bouleversent le jury, la Team Étoile mène 2 à 1",
+      "tag": null,
+      "points": [
+        "Place aux évaluations des 25 ans en duos élève-ancien, sans nomination à la clé : Mosimann étant absent, Sofia mène la journée, avec Lydia, Jonathan et Papy rejoints par trois anciens profs, Kamel Ouali, Oscar Sisto et Marlène Schaff.",
+        "Temps fort en chant sur « Tant qu'on rêve encore » (Le Roi Soleil) : Noémie et Charles Doré (Team Étoile) donnent la chair de poule au jury ; Marlène Schaff se lève pour les serrer dans ses bras, rappelant qu'elle n'est plus prof, Kamel Ouali est ému aux larmes et Jonathan parle d'un duo « magique ».",
+        "Sur le même titre, Cameron et Anne-Laure (Team Starman) s'accompagnent chacun à la guitare : Marlène trouve l'idée originale mais regrette un manque d'interprétation et l'articulation de Cameron, dont Sofia salue toutefois les progrès et la justesse.",
+        "En danse, une chorégraphie imposée de Kamel Ouali puis une improvisation : Isabella et Enola (Starman) séduisent par leur précision et leur complicité, Kamel les applaudit, même si Enola confie quelques erreurs ; pour Zoé et Axel (Étoile), Kamel trouve ça joli et Jonathan relève les progrès de Zoé.",
+        "En théâtre, Félix et Alice (Étoile) sont salués pour leur chute, leur humour et leur écoute, Oscar notant un décalage entre corps et texte ; pour Leeloo et Mélissa (Starman), Papy félicite les progrès de Mélissa mais trouve le jeu pas assez théâtral, Oscar regrettant un manque de conflit et de rythme.",
+        "Verdict : les points du théâtre et du chant reviennent à la Team Étoile, celui de la danse à la Team Starman ; Étoile aborde donc le prime des 25 ans avec 2 points contre 1.",
+        "Après les évaluations, les académiciens déterrent la capsule temporelle enterrée dans le jardin par la promo précédente, puis les anciens quittent le château, non sans mal.",
+        "Zoé appelle sa mère, ravie de la venue des anciens ; en cours de sport avec Ladji, les élèves reçoivent des lettres de fans, lues après la séance.",
+        "Mosimann annonce que les élèves passeront la soirée et la nuit du réveillon du Nouvel An à Paris."
+      ],
+      "eleves": [
+        "noemie",
+        "cameron",
+        "isabella",
+        "zoe",
+        "felix",
+        "leeloo"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2026/12/star-academy-du-30-decembre-2026-resultats-des-evaluations-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-noemie-et-charles-dore-donnent-la-chair-de-poule-a-marlene-schaff/"
+        },
+        {
+          "name": "Mediaterranee",
+          "url": "https://www.mediaterranee.com/3032026-je-men-fous-je-suis-plus-prof-le-calin-de-marlene-schaff.html"
+        },
+        {
+          "name": "Serieously (Ouest-France)",
+          "url": "https://serieously.ouest-france.fr/star-academy-2026-la-team-starman-ou-la-team-etoile-qui-a-le-mieux-reussi-les-evaluations-du-29-decembre-le-recap/"
+        }
+      ]
+    },
     {
       "id": "2026-12-29",
       "title": "Six anciens débarquent au château : équipes, duos et cours de Kamel Ouali avant les évaluations des 25 ans",
@@ -13,7 +55,8 @@
         "Moment gênant avec Charles Doré : ravi de revoir Kamel, il lui rappelle leur première rencontre lors de ses évaluations, mais le chorégraphe avoue ne pas s'en souvenir, expliquant enchaîner énormément de projets ; Charles en conclut en riant qu'il ne l'a pas beaucoup marqué.",
         "En cours de chant, Sofia propose un jeu par équipes, remporté par la Team Starman.",
         "Après un déjeuner commun, place aux répétitions des évaluations ; à l'heure du coup de fil, Mélissa appelle Victor et Anne-Laure sa mère.",
-        "Fanny et Philippine viennent annoncer le programme du prime des 25 ans du samedi 2 janvier, sans élimination, avec plusieurs défis entre les deux équipes ; le titre de meilleure équipe y sera remis et le public y révélera l'ancien élève de la saison repêché pour la tournée 2027."
+        "Fanny et Philippine viennent annoncer le programme du prime des 25 ans du samedi 2 janvier, sans élimination, avec plusieurs défis entre les deux équipes ; le titre de meilleure équipe y sera remis et le public y révélera l'ancien élève de la saison repêché pour la tournée 2027.",
+        "Audience : la quotidienne a réuni 1,33 million de téléspectateurs sur TF1 (13,3 % de part d'audience), en hausse d'un demi-point sur la veille."
       ],
       "eleves": [
         "zoe",
@@ -43,6 +86,10 @@
         {
           "name": "Serieously (Ouest-France)",
           "url": "https://serieously.ouest-france.fr/star-academy-2026-la-team-starman-ou-la-team-etoile-qui-a-le-mieux-reussi-les-evaluations-du-29-decembre-le-recap/"
+        },
+        {
+          "name": "Ozap",
+          "url": "https://www.ozap.com/actu/audiences-pre-access-record-pour-mot-de-passe-avec-damien-thevenot-money-drop-en-baisse-mais-a-un-haut-niveau/658619"
         }
       ]
     },
