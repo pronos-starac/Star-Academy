@@ -1,6 +1,52 @@
 {
-  "updated": "2027-01-01T00:06:30+01:00",
+  "updated": "2027-01-01T19:59:33+01:00",
   "items": [
+    {
+      "id": "2027-01-01",
+      "title": "Répétitions sur le plateau des 25 ans puis réveillon en croisière sur la Seine",
+      "tag": null,
+      "points": [
+        "Journée hors du château pour les six élèves restants (Cameron, Félix, Isabella, Leeloo, Noémie et Zoé) : partis tôt le 31 décembre, ils répètent d'abord sur le plateau du prime des 25 ans avant de passer le réveillon et la nuit à Paris.",
+        "En répétition, Zoé travaille son tableau chanté et dansé avec Lénie et Aurélie Konaté, sous l'œil de Kamel Ouali venu les voir.",
+        "Noémie répète son duo avec Julien Lieb et Cameron le sien avec Franck Lenar ; Leeloo et Victorien (saison 11) peaufinent la chanson composée pour l'anniversaire.",
+        "Les huit anciens éliminés en lice pour le repêchage de la tournée (Amel, Antoine, Brieuc, Elija, Kylian, Morgan, Tracy et Ydriss) répètent à leur tour sur le plateau, et les six académiciens assistent ravis à leurs filages.",
+        "Anne-Laure Sibon, Patrice Maktav et Alice Raucoules se prêtent aussi à un défi chanté.",
+        "Le lieu tenu secret par Mosimann est révélé : habillés pour l'occasion, les élèves fêtent la Saint-Sylvestre à bord d'un bateau sur la Seine, avec Paris illuminé en toile de fond.",
+        "Au programme de la soirée : repas de fête, karaoké, danse et un caricaturiste qui dessine le portrait de chacun des six.",
+        "La nuit s'achève à l'hôtel, en chambres de deux, loin du château pour une fois.",
+        "Annoncé pour le prime des 25 ans du samedi 2 janvier à 21h10 : aucun élève éliminé, mais le public désignera l'ancien éliminé repêché pour la tournée 2027."
+      ],
+      "eleves": [
+        "zoe",
+        "noemie",
+        "cameron",
+        "leeloo",
+        "felix",
+        "isabella"
+      ],
+      "sources": [
+        {
+          "name": "Stars Actu",
+          "url": "https://www.stars-actu.fr/2027/01/star-academy-du-1er-janvier-2027-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-six-eleves-ont-quitte-le-chateau-pour-un-reveillon-a-paris/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-huit-elimines-ont-repete-avant-le-repechage-de-samedi/"
+        },
+        {
+          "name": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/medias/2027/01/01/star-academy-les-eleves-nont-pas-passe-le-reveillon-du-nouvel-an-dans-le-chataau-videos-X6OB4RGCSNAGLPZESZ36SUIZSU/"
+        },
+        {
+          "name": "Viralmag",
+          "url": "https://viralmag.fr/star-academy-2026-reveillon-seine-surprise-mosimann/"
+        }
+      ]
+    },
     {
       "id": "2026-12-31",
       "title": "Emma Daumas et Aurélie Konaté au château : Félix et Leeloo composent pour les 25 ans",
