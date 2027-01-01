@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:59:33+01:00",
+  "updated": "2027-01-02T00:06:23+01:00",
   "items": [
     {
       "id": "2027-01-01",
@@ -14,6 +14,7 @@
         "Le lieu tenu secret par Mosimann est révélé : habillés pour l'occasion, les élèves fêtent la Saint-Sylvestre à bord d'un bateau sur la Seine, avec Paris illuminé en toile de fond.",
         "Au programme de la soirée : repas de fête, karaoké, danse et un caricaturiste qui dessine le portrait de chacun des six.",
         "La nuit s'achève à l'hôtel, en chambres de deux, loin du château pour une fois.",
+        "Petit rituel du Nouvel An à bord : les élèves mangent des raisins sous la table, une tradition censée porter chance en amour.",
         "Annoncé pour le prime des 25 ans du samedi 2 janvier à 21h10 : aucun élève éliminé, mais le public désignera l'ancien éliminé repêché pour la tournée 2027."
       ],
       "eleves": [
@@ -44,6 +45,10 @@
         {
           "name": "Viralmag",
           "url": "https://viralmag.fr/star-academy-2026-reveillon-seine-surprise-mosimann/"
+        },
+        {
+          "name": "Stéphane Larue",
+          "url": "https://stephanelarue.com/star-academy-les-six-eleves-ont-fete-2027-sur-la-seine-karaoke-a-bord/"
         }
       ]
     },
@@ -60,7 +65,8 @@
         "Kamel Ouali prépare aussi un tableau avec Isabella et Emma (saison 12), pendant que des répétitrices font travailler les élèves sur leurs titres du prime.",
         "Emma Daumas et Victorien passent saluer Aurélie et Lénie en pleine répétition de danse.",
         "Côté musique, Noémie et Zoé travaillent leur interprétation avec la répétitrice Philippine, notamment sur « Ne me quitte pas ».",
-        "Annoncé pour le prime des 25 ans du samedi 2 janvier : Isabella sur « Telephone » avec Emma (saison 12), Noémie et Julien Lieb sur « Ne me quitte pas », Cameron et Franck Lenar sur « Formidable » ; aucun élève ne sera éliminé, mais un ancien éliminé de la saison sera repêché pour la tournée 2027."
+        "Annoncé pour le prime des 25 ans du samedi 2 janvier : Isabella sur « Telephone » avec Emma (saison 12), Noémie et Julien Lieb sur « Ne me quitte pas », Cameron et Franck Lenar sur « Formidable » ; aucun élève ne sera éliminé, mais un ancien éliminé de la saison sera repêché pour la tournée 2027.",
+        "Audience : la quotidienne du réveillon, diffusée de 17h25 à 18h40, réunit environ 1,11 million de téléspectateurs (11,1 % de part d'audience), en baisse par rapport à la veille."
       ],
       "eleves": [
         "felix",
@@ -85,6 +91,10 @@
         {
           "name": "Stars Actu",
           "url": "https://www.stars-actu.fr/2026/12/star-academy-du-31-decembre-2026-resume-et-replay-de-la-quotidienne/"
+        },
+        {
+          "name": "Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Saison_14_de_Star_Academy"
         }
       ]
     },
