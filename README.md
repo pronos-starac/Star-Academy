@@ -45,6 +45,7 @@ Une fois ces étapes faites, tes amis peuvent jouer.
 **Toi**, dans l'*Espace organisateur* :
 - le mercredi, saisis les **nominés** ;
 - si le prime oppose deux équipes, coche « Vote quelle équipe va gagner : jaune ou rouge ? » : le vote apparaît dans l'onglet Prono pour la semaine en cours. Saisis l'**équipe gagnante** avant le KO (sinon une carte te la redemande pour la semaine terminée) ;
+- les semaines de repêchage (vote du public pour faire revenir un ancien éliminé), coche « Vote qui sera repêché ? » : les joueurs choisissent parmi les candidats au repêchage (3 points si trouvé). Le vote est déjà activé pour le prime du 2 janvier 2027 avec les 8 candidats annoncés. Saisis l'**élève repêché** après le prime ; une semaine sans éliminé se clôt dès que l'immunisé ou le repêché est saisi ;
 - le samedi, saisis l'**immunisé** désigné au prime, puis l'**éliminé**, et confirme le KO ;
 - sinon, l'éliminé et l'immunisé sont remplis automatiquement d'après le résumé de la quotidienne du dimanche (champs `primeOut` et `primeImmune` de `recaps.json`), seulement s'ils sont cohérents (éliminé parmi les nominés, immunisé parmi les candidats). Les points comptent aussitôt ; dans l'espace organisateur, **Valider** les enregistre, **Rejeter** les ignore pour saisir le résultat à la main. Ta saisie l'emporte toujours ;
 - quand tu le décides, clique sur **Verrouiller les classements finaux**.
